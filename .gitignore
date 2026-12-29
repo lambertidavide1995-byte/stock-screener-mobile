@@ -1,0 +1,7 @@
+engine_data/
+**/__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-*
+*.sqlite.gz
+.DS_Store

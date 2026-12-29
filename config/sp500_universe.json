@@ -1,0 +1,4611 @@
+{
+  "updated_at": "2026-12-21 22:56",
+  "source": "Wikipedia List of S&P 500 companies (Yahoo-normalized tickers)",
+  "count": 503,
+  "megacap_top30": [
+    "NVDA",
+    "AAPL",
+    "MSFT",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "AVGO",
+    "TSLA",
+    "BRK-B",
+    "WMT",
+    "LLY",
+    "JPM",
+    "V",
+    "ORCL",
+    "MA",
+    "XOM",
+    "COST",
+    "NFLX",
+    "JNJ",
+    "HD",
+    "PG",
+    "ABBV",
+    "BAC",
+    "PLTR",
+    "UNH",
+    "CRM",
+    "AMD",
+    "CVX",
+    "KO",
+    "GS"
+  ],
+  "sector_counts": {
+    "XLK": 76,
+    "XLY": 48,
+    "XLC": 22,
+    "XLF": 77,
+    "XLP": 33,
+    "XLV": 59,
+    "XLE": 21,
+    "XLI": 83,
+    "XLB": 24,
+    "XLU": 30,
+    "XLRE": 30
+  },
+  "core_benchmarks": [
+    {
+      "symbol": "SPY",
+      "name": "SPDR S&P 500 ETF Trust (Cap-Weighted)",
+      "group": "Indice USA",
+      "sector_etf": "SPY"
+    },
+    {
+      "symbol": "QQQ",
+      "name": "Invesco QQQ Trust (Nasdaq-100)",
+      "group": "Indice USA",
+      "sector_etf": "XLK"
+    },
+    {
+      "symbol": "IWM",
+      "name": "iShares Russell 2000 ETF (Small Caps)",
+      "group": "Indice USA",
+      "sector_etf": "IWM"
+    },
+    {
+      "symbol": "RSP",
+      "name": "Invesco S&P 500 Equal Weight ETF",
+      "group": "Ampiezza USA",
+      "sector_etf": "SPY"
+    },
+    {
+      "symbol": "TLT",
+      "name": "iShares 20+ Year Treasury Bond ETF",
+      "group": "Tassi / Duration",
+      "sector_etf": "TLT"
+    }
+  ],
+  "companies": [
+    {
+      "symbol": "NVDA",
+      "name": "Nvidia",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": 1,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Hardware, Storage & Peripherals",
+      "sector_etf": "XLK",
+      "megacap_rank": 2,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Systems Software",
+      "sector_etf": "XLK",
+      "megacap_rank": 3,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Broadline Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": 4,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc. (Class A)",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Interactive Media & Services",
+      "sector_etf": "XLC",
+      "megacap_rank": 5,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Interactive Media & Services",
+      "sector_etf": "XLC",
+      "megacap_rank": 6,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": 7,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Automobile Manufacturers",
+      "sector_etf": "XLY",
+      "megacap_rank": 8,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Multi-Sector Holdings",
+      "sector_etf": "XLF",
+      "megacap_rank": 9,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Consumer Staples Merchandise Retail",
+      "sector_etf": "XLP",
+      "megacap_rank": 10,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "LLY",
+      "name": "Lilly (Eli)",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Pharmaceuticals",
+      "sector_etf": "XLV",
+      "megacap_rank": 11,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Diversified Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": 12,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Transaction & Payment Processing Services",
+      "sector_etf": "XLF",
+      "megacap_rank": 13,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": 14,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Transaction & Payment Processing Services",
+      "sector_etf": "XLF",
+      "megacap_rank": 15,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "XOM",
+      "name": "ExxonMobil",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Integrated Oil & Gas",
+      "sector_etf": "XLE",
+      "megacap_rank": 16,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Consumer Staples Merchandise Retail",
+      "sector_etf": "XLP",
+      "megacap_rank": 17,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Movies & Entertainment",
+      "sector_etf": "XLC",
+      "megacap_rank": 18,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Pharmaceuticals",
+      "sector_etf": "XLV",
+      "megacap_rank": 19,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "HD",
+      "name": "Home Depot (The)",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Home Improvement Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": 20,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "PG",
+      "name": "Procter & Gamble",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Personal Care Products",
+      "sector_etf": "XLP",
+      "megacap_rank": 21,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "ABBV",
+      "name": "AbbVie",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Biotechnology",
+      "sector_etf": "XLV",
+      "megacap_rank": 22,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Diversified Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": 23,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": 24,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "UNH",
+      "name": "UnitedHealth Group",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Managed Health Care",
+      "sector_etf": "XLV",
+      "megacap_rank": 25,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": 26,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": 27,
+      "sector_rank": 8
+    },
+    {
+      "symbol": "CVX",
+      "name": "Chevron Corporation",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Integrated Oil & Gas",
+      "sector_etf": "XLE",
+      "megacap_rank": 28,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "KO",
+      "name": "Coca-Cola Company (The)",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "sector_etf": "XLP",
+      "megacap_rank": 29,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Investment Banking & Brokerage",
+      "sector_etf": "XLF",
+      "megacap_rank": 30,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "GE",
+      "name": "GE Aerospace",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "LIN",
+      "name": "Linde plc",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Industrial Gases",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "NEE",
+      "name": "NextEra Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "PLD",
+      "name": "Prologis",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Industrial REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 1
+    },
+    {
+      "symbol": "AMT",
+      "name": "American Tower",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Telecom Tower REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "CAT",
+      "name": "Caterpillar Inc.",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "SHW",
+      "name": "Sherwin-Williams",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Specialty Chemicals",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "SO",
+      "name": "Southern Company",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 2
+    },
+    {
+      "symbol": "COP",
+      "name": "ConocoPhillips",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Exploration & Production",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "DUK",
+      "name": "Duke Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "ECL",
+      "name": "Ecolab",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Specialty Chemicals",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "EQIX",
+      "name": "Equinix",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Data Center REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "RTX",
+      "name": "RTX Corporation",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 3
+    },
+    {
+      "symbol": "CEG",
+      "name": "Constellation Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "EOG",
+      "name": "EOG Resources",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Exploration & Production",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "MCD",
+      "name": "McDonald's",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Restaurants",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "NEM",
+      "name": "Newmont",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Gold",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "TMUS",
+      "name": "T-Mobile US",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Wireless Telecommunication Services",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "UNP",
+      "name": "Union Pacific Corporation",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Rail Transportation",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "WELL",
+      "name": "Welltower",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Health Care REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 4
+    },
+    {
+      "symbol": "ABT",
+      "name": "Abbott Laboratories",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "APD",
+      "name": "Air Products",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Industrial Gases",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "DIS",
+      "name": "Walt Disney Company (The)",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Movies & Entertainment",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "LOW",
+      "name": "Lowe's",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Home Improvement Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "PEP",
+      "name": "PepsiCo",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "SPG",
+      "name": "Simon Property Group",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Retail REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "UBER",
+      "name": "Uber",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Passenger Ground Transportation",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "VST",
+      "name": "Vistra Corp.",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "WMB",
+      "name": "Williams Companies",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Storage & Transportation",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 5
+    },
+    {
+      "symbol": "BKNG",
+      "name": "Booking Holdings",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Hotels, Resorts & Cruise Lines",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "DLR",
+      "name": "Digital Realty",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Data Center REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "FCX",
+      "name": "Freeport-McMoRan",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Copper",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "HON",
+      "name": "Honeywell Technologies",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Conglomerates",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "MRK",
+      "name": "Merck & Co.",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Pharmaceuticals",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "PM",
+      "name": "Philip Morris International",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Tobacco",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "SLB",
+      "name": "Schlumberger",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Equipment & Services",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "SRE",
+      "name": "Sempra",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "VZ",
+      "name": "Verizon",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Integrated Telecommunication Services",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "WFC",
+      "name": "Wells Fargo",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Diversified Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 6
+    },
+    {
+      "symbol": "AEP",
+      "name": "American Electric Power",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "CRH",
+      "name": "CRH plc",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Construction Materials",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "ETN",
+      "name": "Eaton Corporation",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Electrical Components & Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "KMI",
+      "name": "Kinder Morgan",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Storage & Transportation",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "MDLZ",
+      "name": "Mondelez International",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Packaged Foods & Meats",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "O",
+      "name": "Realty Income",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Retail REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "T",
+      "name": "AT&T",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Integrated Telecommunication Services",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "TJX",
+      "name": "TJX Companies",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Apparel Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Life Sciences Tools & Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 7
+    },
+    {
+      "symbol": "BA",
+      "name": "Boeing",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 8
+    },
+    {
+      "symbol": "CL",
+      "name": "Colgate-Palmolive",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Household Products",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 8
+    },
+    {
+      "symbol": "CMCSA",
+      "name": "Comcast",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Cable & Satellite",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": 8
+    },
+    {
+      "symbol": "D",
+      "name": "Dominion Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 8
+    },
+    {
+      "symbol": "ISRG",
+      "name": "Intuitive Surgical",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 8
+    },
+    {
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Investment Banking & Brokerage",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 8
+    },
+    {
+      "symbol": "NKE",
+      "name": "Nike, Inc.",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Apparel, Accessories & Luxury Goods",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 8
+    },
+    {
+      "symbol": "OKE",
+      "name": "Oneok",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Storage & Transportation",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 8
+    },
+    {
+      "symbol": "PSA",
+      "name": "Public Storage",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Self-Storage REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 8
+    },
+    {
+      "symbol": "AMGN",
+      "name": "Amgen",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Biotechnology",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 9
+    },
+    {
+      "symbol": "AXP",
+      "name": "American Express",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Consumer Finance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 9
+    },
+    {
+      "symbol": "CCI",
+      "name": "Crown Castle",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Telecom Tower REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 9
+    },
+    {
+      "symbol": "CSCO",
+      "name": "Cisco",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Communications Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 9
+    },
+    {
+      "symbol": "DE",
+      "name": "Deere & Company",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Agricultural & Farm Machinery",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 9
+    },
+    {
+      "symbol": "EXC",
+      "name": "Exelon",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 9
+    },
+    {
+      "symbol": "MO",
+      "name": "Altria",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Tobacco",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 9
+    },
+    {
+      "symbol": "PSX",
+      "name": "Phillips 66",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Refining & Marketing",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 9
+    },
+    {
+      "symbol": "SBUX",
+      "name": "Starbucks",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Restaurants",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 9
+    },
+    {
+      "symbol": "VMC",
+      "name": "Vulcan Materials Company",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Construction Materials",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 9
+    },
+    {
+      "symbol": "BLK",
+      "name": "BlackRock",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "BSX",
+      "name": "Boston Scientific",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "CBRE",
+      "name": "CBRE Group",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Real Estate Services",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "CMG",
+      "name": "Chipotle Mexican Grill",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Restaurants",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "IBM",
+      "name": "IBM",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "IT Consulting & Other Services",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "LMT",
+      "name": "Lockheed Martin",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "MLM",
+      "name": "Martin Marietta Materials",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Construction Materials",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "MPC",
+      "name": "Marathon Petroleum",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Refining & Marketing",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "PCG",
+      "name": "PG&E Corporation",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "TGT",
+      "name": "Target Corporation",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Consumer Staples Merchandise Retail",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "TTWO",
+      "name": "Take-Two Interactive",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Interactive Home Entertainment",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": 10
+    },
+    {
+      "symbol": "ADBE",
+      "name": "Adobe Inc.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "ADP",
+      "name": "Automatic Data Processing",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Human Resource & Employment Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "C",
+      "name": "Citigroup",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Diversified Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "CHTR",
+      "name": "Charter Communications",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Cable & Satellite",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "EXR",
+      "name": "Extra Space Storage",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Self-Storage REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "KMB",
+      "name": "Kimberly-Clark",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Household Products",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "NUE",
+      "name": "Nucor",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Steel",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "ORLY",
+      "name": "O'Reilly Automotive",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Automotive Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "PEG",
+      "name": "Public Service Enterprise Group",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "PFE",
+      "name": "Pfizer",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Pharmaceuticals",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "VLO",
+      "name": "Valero Energy",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Refining & Marketing",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 11
+    },
+    {
+      "symbol": "GILD",
+      "name": "Gilead Sciences",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Biotechnology",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 12
+    },
+    {
+      "symbol": "KR",
+      "name": "Kroger",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Food Retail",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 12
+    },
+    {
+      "symbol": "MAR",
+      "name": "Marriott International",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Hotels, Resorts & Cruise Lines",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 12
+    },
+    {
+      "symbol": "SCHW",
+      "name": "Charles Schwab Corporation",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Investment Banking & Brokerage",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 12
+    },
+    {
+      "symbol": "TRGP",
+      "name": "Targa Resources",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Storage & Transportation",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 12
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 12
+    },
+    {
+      "symbol": "UPS",
+      "name": "United Parcel Service",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Air Freight & Logistics",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 12
+    },
+    {
+      "symbol": "VICI",
+      "name": "Vici Properties",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Hotel & Resort REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 12
+    },
+    {
+      "symbol": "XEL",
+      "name": "Xcel Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 12
+    },
+    {
+      "symbol": "BKR",
+      "name": "Baker Hughes",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Equipment & Services",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 13
+    },
+    {
+      "symbol": "ED",
+      "name": "Consolidated Edison",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 13
+    },
+    {
+      "symbol": "GIS",
+      "name": "General Mills",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Packaged Foods & Meats",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 13
+    },
+    {
+      "symbol": "OMC",
+      "name": "Omnicom Group",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Advertising",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": 13
+    },
+    {
+      "symbol": "PH",
+      "name": "Parker Hannifin",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 13
+    },
+    {
+      "symbol": "PPG",
+      "name": "PPG Industries",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Specialty Chemicals",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 13
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 13
+    },
+    {
+      "symbol": "RCL",
+      "name": "Royal Caribbean Group",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Hotels, Resorts & Cruise Lines",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 13
+    },
+    {
+      "symbol": "SPGI",
+      "name": "S&P Global",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Financial Exchanges & Data",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 13
+    },
+    {
+      "symbol": "SYK",
+      "name": "Stryker Corporation",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 13
+    },
+    {
+      "symbol": "DHR",
+      "name": "Danaher Corporation",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Life Sciences Tools & Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 14
+    },
+    {
+      "symbol": "DOW",
+      "name": "Dow Inc.",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Commodity Chemicals",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 14
+    },
+    {
+      "symbol": "EIX",
+      "name": "Edison International",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 14
+    },
+    {
+      "symbol": "FANG",
+      "name": "Diamondback Energy",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Exploration & Production",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 14
+    },
+    {
+      "symbol": "GM",
+      "name": "General Motors",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Automobile Manufacturers",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 14
+    },
+    {
+      "symbol": "INTU",
+      "name": "Intuit",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 14
+    },
+    {
+      "symbol": "LYV",
+      "name": "Live Nation Entertainment",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Movies & Entertainment",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": 14
+    },
+    {
+      "symbol": "PGR",
+      "name": "Progressive Corporation",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Property & Casualty Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 14
+    },
+    {
+      "symbol": "SYY",
+      "name": "Sysco",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Food Distributors",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 14
+    },
+    {
+      "symbol": "TT",
+      "name": "Trane Technologies",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Building Products",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 14
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductor Materials & Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "CB",
+      "name": "Chubb Limited",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Property & Casualty Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "F",
+      "name": "Ford Motor Company",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Automobile Manufacturers",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "FOXA",
+      "name": "Fox Corporation (Class A)",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Broadcasting",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "IFF",
+      "name": "International Flavors & Fragrances",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Specialty Chemicals",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "IRM",
+      "name": "Iron Mountain",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Other Specialized REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "MNST",
+      "name": "Monster Beverage",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "OXY",
+      "name": "Occidental Petroleum",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Exploration & Production",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "VRTX",
+      "name": "Vertex Pharmaceuticals",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Biotechnology",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "WEC",
+      "name": "WEC Energy Group",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "WM",
+      "name": "Waste Management",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Environmental & Facilities Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 15
+    },
+    {
+      "symbol": "AWK",
+      "name": "American Water Works",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Water Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 16
+    },
+    {
+      "symbol": "BMY",
+      "name": "Bristol Myers Squibb",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Pharmaceuticals",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 16
+    },
+    {
+      "symbol": "GD",
+      "name": "General Dynamics",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 16
+    },
+    {
+      "symbol": "HAL",
+      "name": "Halliburton",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Equipment & Services",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 16
+    },
+    {
+      "symbol": "HLT",
+      "name": "Hilton Worldwide",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Hotels, Resorts & Cruise Lines",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 16
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 16
+    },
+    {
+      "symbol": "SBAC",
+      "name": "SBA Communications",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Telecom Tower REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 16
+    },
+    {
+      "symbol": "STLD",
+      "name": "Steel Dynamics",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Steel",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 16
+    },
+    {
+      "symbol": "STZ",
+      "name": "Constellation Brands",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Distillers & Vintners",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 16
+    },
+    {
+      "symbol": "AZO",
+      "name": "AutoZone",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Automotive Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 17
+    },
+    {
+      "symbol": "DTE",
+      "name": "DTE Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 17
+    },
+    {
+      "symbol": "DVN",
+      "name": "Devon Energy",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Exploration & Production",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 17
+    },
+    {
+      "symbol": "ICE",
+      "name": "Intercontinental Exchange",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Financial Exchanges & Data",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 17
+    },
+    {
+      "symbol": "KDP",
+      "name": "Keurig Dr Pepper",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Soft Drinks & Non-alcoholic Beverages",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 17
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductor Materials & Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 17
+    },
+    {
+      "symbol": "MDT",
+      "name": "Medtronic",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 17
+    },
+    {
+      "symbol": "NOC",
+      "name": "Northrop Grumman",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 17
+    },
+    {
+      "symbol": "PKG",
+      "name": "Packaging Corporation of America",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 17
+    },
+    {
+      "symbol": "WY",
+      "name": "Weyerhaeuser",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Timber REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 17
+    },
+    {
+      "symbol": "ABNB",
+      "name": "Airbnb",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Hotels, Resorts & Cruise Lines",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 18
+    },
+    {
+      "symbol": "CME",
+      "name": "CME Group",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Financial Exchanges & Data",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 18
+    },
+    {
+      "symbol": "ELV",
+      "name": "Elevance Health",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Managed Health Care",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 18
+    },
+    {
+      "symbol": "EQT",
+      "name": "EQT Corporation",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Exploration & Production",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 18
+    },
+    {
+      "symbol": "ETR",
+      "name": "Entergy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 18
+    },
+    {
+      "symbol": "HSY",
+      "name": "Hershey Company (The)",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Packaged Foods & Meats",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 18
+    },
+    {
+      "symbol": "IP",
+      "name": "International Paper",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 18
+    },
+    {
+      "symbol": "ITW",
+      "name": "Illinois Tool Works",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 18
+    },
+    {
+      "symbol": "NOW",
+      "name": "ServiceNow",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Systems Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 18
+    },
+    {
+      "symbol": "VTR",
+      "name": "Ventas",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Health Care REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 18
+    },
+    {
+      "symbol": "BALL",
+      "name": "Ball Corporation",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Metal, Glass & Plastic Containers",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 19
+    },
+    {
+      "symbol": "CI",
+      "name": "Cigna",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 19
+    },
+    {
+      "symbol": "CTAS",
+      "name": "Cintas",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Diversified Support Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 19
+    },
+    {
+      "symbol": "EL",
+      "name": "Estée Lauder Companies (The)",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Personal Care Products",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 19
+    },
+    {
+      "symbol": "INVH",
+      "name": "Invitation Homes",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Single-Family Residential REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 19
+    },
+    {
+      "symbol": "KKR",
+      "name": "KKR & Co.",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 19
+    },
+    {
+      "symbol": "LULU",
+      "name": "Lululemon Athletica",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Apparel, Accessories & Luxury Goods",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 19
+    },
+    {
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Systems Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 19
+    },
+    {
+      "symbol": "PPL",
+      "name": "PPL Corporation",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 19
+    },
+    {
+      "symbol": "ADM",
+      "name": "Archer Daniels Midland",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Agricultural Products & Services",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": 20
+    },
+    {
+      "symbol": "CF",
+      "name": "CF Industries",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Fertilizers & Agricultural Chemicals",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": 20
+    },
+    {
+      "symbol": "COF",
+      "name": "Capital One",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Consumer Finance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": 20
+    },
+    {
+      "symbol": "DRI",
+      "name": "Darden Restaurants",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Restaurants",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": 20
+    },
+    {
+      "symbol": "ES",
+      "name": "Eversource Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": 20
+    },
+    {
+      "symbol": "EXE",
+      "name": "Expand Energy",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Exploration & Production",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": 20
+    },
+    {
+      "symbol": "FDX",
+      "name": "FedEx",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Air Freight & Logistics",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": 20
+    },
+    {
+      "symbol": "KLAC",
+      "name": "KLA Corporation",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductor Materials & Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": 20
+    },
+    {
+      "symbol": "MAA",
+      "name": "Mid-America Apartment Communities",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Multi-Family Residential REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": 20
+    },
+    {
+      "symbol": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Biotechnology",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": 20
+    },
+    {
+      "symbol": "A",
+      "name": "Agilent Technologies",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Life Sciences Tools & Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ACGL",
+      "name": "Arch Capital Group",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Property & Casualty Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ACN",
+      "name": "Accenture",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "IT Consulting & Other Services",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ADI",
+      "name": "Analog Devices",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ADSK",
+      "name": "Autodesk",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AEE",
+      "name": "Ameren",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AFL",
+      "name": "Aflac",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Life & Health Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AIG",
+      "name": "American International Group",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Multi-line Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AIZ",
+      "name": "Assurant",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Multi-line Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AJG",
+      "name": "Arthur J. Gallagher & Co.",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Insurance Brokers",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AKAM",
+      "name": "Akamai Technologies",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Internet Services & Infrastructure",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ALB",
+      "name": "Albemarle Corporation",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Specialty Chemicals",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ALGN",
+      "name": "Align Technology",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Supplies",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ALL",
+      "name": "Allstate",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Property & Casualty Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ALLE",
+      "name": "Allegion",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Building Products",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AMCR",
+      "name": "Amcor",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AME",
+      "name": "Ametek",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Electrical Components & Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AMP",
+      "name": "Ameriprise Financial",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Communications Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AON",
+      "name": "Aon plc",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Insurance Brokers",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AOS",
+      "name": "A. O. Smith",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Building Products",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "APA",
+      "name": "APA Corporation",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Exploration & Production",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "APH",
+      "name": "Amphenol",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Electronic Components",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "APO",
+      "name": "Apollo Global Management",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "APP",
+      "name": "AppLovin",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Advertising",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "APTV",
+      "name": "Aptiv",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Automotive Parts & Equipment",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ARE",
+      "name": "Alexandria Real Estate Equities",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Office REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ARES",
+      "name": "Ares Management",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ATO",
+      "name": "Atmos Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Gas Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AVY",
+      "name": "Avery Dennison",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "AXON",
+      "name": "Axon Enterprise",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BAX",
+      "name": "Baxter International",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BBY",
+      "name": "Best Buy",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Computer & Electronics Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BDX",
+      "name": "Becton Dickinson",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BE",
+      "name": "Bloom Energy",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Electrical Components & Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BEN",
+      "name": "Franklin Resources",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BF-B",
+      "name": "Brown–Forman",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Distillers & Vintners",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BG",
+      "name": "Bunge Global",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Agricultural Products & Services",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BIIB",
+      "name": "Biogen",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Biotechnology",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BNY",
+      "name": "BNY Mellon",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BR",
+      "name": "Broadridge Financial Solutions",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Data Processing & Outsourced Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BRO",
+      "name": "Brown & Brown",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Insurance Brokers",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BX",
+      "name": "Blackstone Inc.",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "BXP",
+      "name": "BXP, Inc.",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Office REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CAH",
+      "name": "Cardinal Health",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Distributors",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CARR",
+      "name": "Carrier Global",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Building Products",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CASY",
+      "name": "Casey's",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Food Retail",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CBOE",
+      "name": "Cboe Global Markets",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Financial Exchanges & Data",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CCL",
+      "name": "Carnival Corporation",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Hotels, Resorts & Cruise Lines",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CDNS",
+      "name": "Cadence Design Systems",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CDW",
+      "name": "CDW Corporation",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Distributors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CFG",
+      "name": "Citizens Financial Group",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Regional Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CHD",
+      "name": "Church & Dwight",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Household Products",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CHRW",
+      "name": "C.H. Robinson",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Air Freight & Logistics",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CIEN",
+      "name": "Ciena",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Communications Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CINF",
+      "name": "Cincinnati Financial",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Property & Casualty Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CLX",
+      "name": "Clorox",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Household Products",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CMI",
+      "name": "Cummins",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CMS",
+      "name": "CMS Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CNC",
+      "name": "Centene Corporation",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Managed Health Care",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CNP",
+      "name": "CenterPoint Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "COHR",
+      "name": "Coherent Corp.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Electronic Components",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "COIN",
+      "name": "Coinbase",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Financial Exchanges & Data",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "COO",
+      "name": "Cooper Companies (The)",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Supplies",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "COR",
+      "name": "Cencora",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Distributors",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CPAY",
+      "name": "Corpay",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Transaction & Payment Processing Services",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CPRT",
+      "name": "Copart",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Diversified Support Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CPT",
+      "name": "Camden Property Trust",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Multi-Family Residential REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CRL",
+      "name": "Charles River Laboratories",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Life Sciences Tools & Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Systems Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CSGP",
+      "name": "CoStar Group",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Real Estate Services",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CSX",
+      "name": "CSX Corporation",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Rail Transportation",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CTSH",
+      "name": "Cognizant",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "IT Consulting & Other Services",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CVNA",
+      "name": "Carvana",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Automotive Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "CVS",
+      "name": "CVS Health",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DAL",
+      "name": "Delta Air Lines",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Passenger Airlines",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DASH",
+      "name": "DoorDash",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Specialized Consumer Services",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DD",
+      "name": "DuPont",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Conglomerates",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DDOG",
+      "name": "Datadog",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DECK",
+      "name": "Deckers Brands",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Footwear",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Hardware, Storage & Peripherals",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DG",
+      "name": "Dollar General",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Consumer Staples Merchandise Retail",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DGX",
+      "name": "Quest Diagnostics",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DHI",
+      "name": "D. R. Horton",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Homebuilding",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DLTR",
+      "name": "Dollar Tree",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Consumer Staples Merchandise Retail",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DOC",
+      "name": "Healthpeak Properties",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Health Care REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DOV",
+      "name": "Dover Corporation",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DPZ",
+      "name": "Domino's",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Restaurants",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DVA",
+      "name": "DaVita",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "DXCM",
+      "name": "Dexcom",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "EBAY",
+      "name": "eBay Inc.",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Broadline Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ECHO",
+      "name": "EchoStar",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Wireless Telecommunication Services",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "EFX",
+      "name": "Equifax",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Research & Consulting Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "EG",
+      "name": "Everest Group",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Reinsurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "EME",
+      "name": "Emcor",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Construction & Engineering",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "EMR",
+      "name": "Emerson Electric",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Electrical Components & Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ERIE",
+      "name": "Erie Indemnity",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Insurance Brokers",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ESS",
+      "name": "Essex Property Trust",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Multi-Family Residential REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "EVRG",
+      "name": "Evergy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "EW",
+      "name": "Edwards Lifesciences",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "EXPD",
+      "name": "Expeditors International",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Air Freight & Logistics",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "EXPE",
+      "name": "Expedia Group",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Hotels, Resorts & Cruise Lines",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FAST",
+      "name": "Fastenal",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Trading Companies & Distributors",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FDS",
+      "name": "FactSet",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Financial Exchanges & Data",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FDXF",
+      "name": "FedEx Freight",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Cargo Ground Transportation",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FE",
+      "name": "FirstEnergy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FERG",
+      "name": "Ferguson Enterprises",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Trading Companies & Distributors",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FFIV",
+      "name": "F5, Inc.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Communications Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FICO",
+      "name": "Fair Isaac",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FIS",
+      "name": "Fidelity National Information Services",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Transaction & Payment Processing Services",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FISV",
+      "name": "Fiserv",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Transaction & Payment Processing Services",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FITB",
+      "name": "Fifth Third Bancorp",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Regional Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FIX",
+      "name": "Comfort Systems USA",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Construction & Engineering",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FLEX",
+      "name": "Flex Ltd.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Electronic Manufacturing Services",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FOX",
+      "name": "Fox Corporation (Class B)",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Broadcasting",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FRT",
+      "name": "Federal Realty Investment Trust",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Retail REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FSLR",
+      "name": "First Solar",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FTNT",
+      "name": "Fortinet",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Systems Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "FTV",
+      "name": "Fortive",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GDDY",
+      "name": "GoDaddy",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Internet Services & Infrastructure",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GEHC",
+      "name": "GE HealthCare",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GEN",
+      "name": "Gen Digital",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Systems Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Heavy Electrical Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GL",
+      "name": "Globe Life",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Life & Health Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GLW",
+      "name": "Corning Inc.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Electronic Components",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GNRC",
+      "name": "Generac",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Heavy Electrical Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GOOG",
+      "name": "Alphabet Inc. (Class C)",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Interactive Media & Services",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GPC",
+      "name": "Genuine Parts Company",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Distributors",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GPN",
+      "name": "Global Payments",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Transaction & Payment Processing Services",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GRMN",
+      "name": "Garmin",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Consumer Electronics",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "GWW",
+      "name": "W. W. Grainger",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HAS",
+      "name": "Hasbro",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Leisure Products",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HBAN",
+      "name": "Huntington Bancshares",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Regional Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HCA",
+      "name": "HCA Healthcare",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Facilities",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HIG",
+      "name": "Hartford (The)",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Property & Casualty Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HII",
+      "name": "Huntington Ingalls Industries",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HONA",
+      "name": "Honeywell Aerospace",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HOOD",
+      "name": "Robinhood Markets",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Investment Banking & Brokerage",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HPE",
+      "name": "Hewlett Packard Enterprise",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Hardware, Storage & Peripherals",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HPQ",
+      "name": "HP Inc.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Hardware, Storage & Peripherals",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HRL",
+      "name": "Hormel Foods",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Packaged Foods & Meats",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HSIC",
+      "name": "Henry Schein",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Distributors",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HST",
+      "name": "Host Hotels & Resorts",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Hotel & Resort REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HUBB",
+      "name": "Hubbell Incorporated",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HUM",
+      "name": "Humana",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Managed Health Care",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "HWM",
+      "name": "Howmet Aerospace",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "IBKR",
+      "name": "Interactive Brokers",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Investment Banking & Brokerage",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "IDXX",
+      "name": "Idexx Laboratories",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "IEX",
+      "name": "IDEX Corporation",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ILMN",
+      "name": "Illumina, Inc.",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Life Sciences Tools & Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "INCY",
+      "name": "Incyte",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Biotechnology",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "IQV",
+      "name": "IQVIA",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Life Sciences Tools & Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "IR",
+      "name": "Ingersoll Rand",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "IT",
+      "name": "Gartner",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "IT Consulting & Other Services",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "IVZ",
+      "name": "Invesco",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "J",
+      "name": "Jacobs Solutions",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Construction & Engineering",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "JBHT",
+      "name": "J.B. Hunt",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Cargo Ground Transportation",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "JBL",
+      "name": "Jabil",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Electronic Manufacturing Services",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "JCI",
+      "name": "Johnson Controls",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Building Products",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "JKHY",
+      "name": "Jack Henry & Associates",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Transaction & Payment Processing Services",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "KEY",
+      "name": "KeyCorp",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Regional Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "KEYS",
+      "name": "Keysight Technologies",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Electronic Equipment & Instruments",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "KHC",
+      "name": "Kraft Heinz",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Packaged Foods & Meats",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "KIM",
+      "name": "Kimco Realty",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Retail REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "L",
+      "name": "Loews Corporation",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Multi-line Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "LDOS",
+      "name": "Leidos",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Diversified Support Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "LEN",
+      "name": "Lennar",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Homebuilding",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "LH",
+      "name": "Labcorp",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "LHX",
+      "name": "L3Harris",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "LII",
+      "name": "Lennox International",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Building Products",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "LITE",
+      "name": "Lumentum",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Communications Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "LNT",
+      "name": "Alliant Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Electric Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "LUV",
+      "name": "Southwest Airlines",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Passenger Airlines",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "LVS",
+      "name": "Las Vegas Sands",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Casinos & Gaming",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "LYB",
+      "name": "LyondellBasell",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Specialty Chemicals",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MAS",
+      "name": "Masco",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Building Products",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MCHP",
+      "name": "Microchip Technology",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MCK",
+      "name": "McKesson",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Distributors",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MCO",
+      "name": "Moody's Corporation",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Financial Exchanges & Data",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MET",
+      "name": "MetLife",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Life & Health Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MGM",
+      "name": "MGM Resorts",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Casinos & Gaming",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MKC",
+      "name": "McCormick & Company",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Packaged Foods & Meats",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MMM",
+      "name": "3M",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Conglomerates",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MOS",
+      "name": "Mosaic Company (The)",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Fertilizers & Agricultural Chemicals",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MPWR",
+      "name": "Monolithic Power Systems",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MRNA",
+      "name": "Moderna",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Biotechnology",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MRSH",
+      "name": "Marsh McLennan",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Insurance Brokers",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MSCI",
+      "name": "MSCI",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Financial Exchanges & Data",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MSI",
+      "name": "Motorola Solutions",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Communications Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MTB",
+      "name": "M&T Bank",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Regional Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "MTD",
+      "name": "Mettler Toledo",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Life Sciences Tools & Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NCLH",
+      "name": "Norwegian Cruise Line Holdings",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Hotels, Resorts & Cruise Lines",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Financial Exchanges & Data",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NDSN",
+      "name": "Nordson Corporation",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NI",
+      "name": "NiSource",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NRG",
+      "name": "NRG Energy",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Independent Power Producers & Energy Traders",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NSC",
+      "name": "Norfolk Southern",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Rail Transportation",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NTAP",
+      "name": "NetApp",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Hardware, Storage & Peripherals",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NTRS",
+      "name": "Northern Trust",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NVR",
+      "name": "NVR, Inc.",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Homebuilding",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NWS",
+      "name": "News Corp (Class B)",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Publishing",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NWSA",
+      "name": "News Corp (Class A)",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Publishing",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ODFL",
+      "name": "Old Dominion",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Cargo Ground Transportation",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "OKTA",
+      "name": "Okta, Inc.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ON",
+      "name": "ON Semiconductor",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "OTIS",
+      "name": "Otis Worldwide",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "P",
+      "name": "Everpure",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Hardware, Storage & Peripherals",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PAYX",
+      "name": "Paychex",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Human Resource & Employment Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PCAR",
+      "name": "Paccar",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PFG",
+      "name": "Principal Financial Group",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Life & Health Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PHM",
+      "name": "PulteGroup",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Homebuilding",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PNC",
+      "name": "PNC Financial Services",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Diversified Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PNR",
+      "name": "Pentair",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PNW",
+      "name": "Pinnacle West Capital",
+      "gics_sector": "Utilities",
+      "gics_sub_industry": "Multi-Utilities",
+      "sector_etf": "XLU",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PODD",
+      "name": "Insulet Corporation",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PRU",
+      "name": "Prudential Financial",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Life & Health Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PTC",
+      "name": "PTC Inc.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PWR",
+      "name": "Quanta Services",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Construction & Engineering",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "PYPL",
+      "name": "PayPal",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Transaction & Payment Processing Services",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "Q",
+      "name": "Qnity Electronics",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductor Materials & Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "RDDT",
+      "name": "Reddit",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Interactive Media & Services",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "REG",
+      "name": "Regency Centers",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Retail REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "RF",
+      "name": "Regions Financial Corporation",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Regional Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "RJF",
+      "name": "Raymond James Financial",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Investment Banking & Brokerage",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "RKT",
+      "name": "Rocket Companies",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Commercial & Residential Mortgage Finance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "RL",
+      "name": "Ralph Lauren Corporation",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Apparel, Accessories & Luxury Goods",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "RMD",
+      "name": "ResMed",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ROK",
+      "name": "Rockwell Automation",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Electrical Components & Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ROL",
+      "name": "Rollins, Inc.",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Environmental & Facilities Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ROP",
+      "name": "Roper Technologies",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Electronic Equipment & Instruments",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ROST",
+      "name": "Ross Stores",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Apparel Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "RSG",
+      "name": "Republic Services",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Environmental & Facilities Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "RVTY",
+      "name": "Revvity",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SJM",
+      "name": "J.M. Smucker Company (The)",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Packaged Foods & Meats",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SKYD",
+      "name": "Skydance",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Movies & Entertainment",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SMCI",
+      "name": "Supermicro",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Hardware, Storage & Peripherals",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SN",
+      "name": "SharkNinja",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Household Appliances",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SNA",
+      "name": "Snap-on",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SNDK",
+      "name": "Sandisk",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Hardware, Storage & Peripherals",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SNPS",
+      "name": "Synopsys",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SOLV",
+      "name": "Solventum",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Technology",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "STE",
+      "name": "Steris",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "STT",
+      "name": "State Street Corporation",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "STX",
+      "name": "Seagate Technology",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Hardware, Storage & Peripherals",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SW",
+      "name": "Smurfit Westrock",
+      "gics_sector": "Materials",
+      "gics_sub_industry": "Paper & Plastic Packaging Products & Materials",
+      "sector_etf": "XLB",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SWK",
+      "name": "Stanley Black & Decker",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SWKS",
+      "name": "Skyworks Solutions",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductors",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "SYF",
+      "name": "Synchrony Financial",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Consumer Finance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TDG",
+      "name": "TransDigm Group",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TDY",
+      "name": "Teledyne Technologies",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Electronic Equipment & Instruments",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TEL",
+      "name": "TE Connectivity",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Electronic Manufacturing Services",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TER",
+      "name": "Teradyne",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Semiconductor Materials & Equipment",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TFC",
+      "name": "Truist Financial",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Diversified Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TKO",
+      "name": "TKO Group Holdings",
+      "gics_sector": "Communication Services",
+      "gics_sub_industry": "Movies & Entertainment",
+      "sector_etf": "XLC",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TPL",
+      "name": "Texas Pacific Land Corporation",
+      "gics_sector": "Energy",
+      "gics_sub_industry": "Oil & Gas Exploration & Production",
+      "sector_etf": "XLE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TPR",
+      "name": "Tapestry, Inc.",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Apparel, Accessories & Luxury Goods",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TRMB",
+      "name": "Trimble Inc.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TROW",
+      "name": "T. Rowe Price",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Asset Management & Custody Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TRV",
+      "name": "Travelers Companies (The)",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Property & Casualty Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TSCO",
+      "name": "Tractor Supply",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Other Specialty Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TSN",
+      "name": "Tyson Foods",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Packaged Foods & Meats",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TWLO",
+      "name": "Twilio",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Systems Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TXT",
+      "name": "Textron",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Aerospace & Defense",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "TYL",
+      "name": "Tyler Technologies",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "UAL",
+      "name": "United Airlines Holdings",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Passenger Airlines",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "UDR",
+      "name": "UDR, Inc.",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Multi-Family Residential REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "UHS",
+      "name": "Universal Health Services",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Facilities",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ULTA",
+      "name": "Ulta Beauty",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Other Specialty Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "URI",
+      "name": "United Rentals",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Trading Companies & Distributors",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "USB",
+      "name": "U.S. Bancorp",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Diversified Banks",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "VEEV",
+      "name": "Veeva Systems",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Technology",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "VLTO",
+      "name": "Veralto",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Environmental & Facilities Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "VMRK",
+      "name": "Vivmark Residential",
+      "gics_sector": "Real Estate",
+      "gics_sub_industry": "Multi-Family Residential REITs",
+      "sector_etf": "XLRE",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "VRSK",
+      "name": "Verisk Analytics",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Research & Consulting Services",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "VRSN",
+      "name": "Verisign",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Internet Services & Infrastructure",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "VRT",
+      "name": "Vertiv",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Electrical Components & Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "VTRS",
+      "name": "Viatris",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Pharmaceuticals",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "VYLR",
+      "name": "Vylor",
+      "gics_sector": "Consumer Staples",
+      "gics_sub_industry": "Agricultural Products & Services",
+      "sector_etf": "XLP",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "WAB",
+      "name": "Wabtec",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "WAT",
+      "name": "Waters Corporation",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Life Sciences Tools & Services",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "WDAY",
+      "name": "Workday, Inc.",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Application Software",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "WDC",
+      "name": "Western Digital",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Technology Hardware, Storage & Peripherals",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "WRB",
+      "name": "W. R. Berkley Corporation",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Property & Casualty Insurance",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "WSM",
+      "name": "Williams-Sonoma, Inc.",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Homefurnishing Retail",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "WST",
+      "name": "West Pharmaceutical Services",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Supplies",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "WTW",
+      "name": "Willis Towers Watson",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Insurance Brokers",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "WYNN",
+      "name": "Wynn Resorts",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Casinos & Gaming",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "XYL",
+      "name": "Xylem Inc.",
+      "gics_sector": "Industrials",
+      "gics_sub_industry": "Industrial Machinery & Supplies & Components",
+      "sector_etf": "XLI",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "XYZ",
+      "name": "Block, Inc.",
+      "gics_sector": "Financials",
+      "gics_sub_industry": "Transaction & Payment Processing Services",
+      "sector_etf": "XLF",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "YUM",
+      "name": "Yum! Brands",
+      "gics_sector": "Consumer Discretionary",
+      "gics_sub_industry": "Restaurants",
+      "sector_etf": "XLY",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ZBH",
+      "name": "Zimmer Biomet",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Health Care Equipment",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ZBRA",
+      "name": "Zebra Technologies",
+      "gics_sector": "Information Technology",
+      "gics_sub_industry": "Electronic Equipment & Instruments",
+      "sector_etf": "XLK",
+      "megacap_rank": null,
+      "sector_rank": null
+    },
+    {
+      "symbol": "ZTS",
+      "name": "Zoetis",
+      "gics_sector": "Health Care",
+      "gics_sub_industry": "Pharmaceuticals",
+      "sector_etf": "XLV",
+      "megacap_rank": null,
+      "sector_rank": null
+    }
+  ]
+}

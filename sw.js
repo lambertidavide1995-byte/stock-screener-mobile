@@ -1,4 +1,4 @@
-const CACHE_NAME = 'screener-mobile-v2';
+const CACHE_NAME = 'screener-mobile-v3';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './assets/icon-192.png', './assets/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
@@ -17,16 +17,17 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
-  if (url.pathname.includes('mobile_bundle.json')) {
-    // Always try fresh data from network first, fall back to cached copy if offline
+  if (url.pathname.includes('mobile_bundle.json') || url.pathname.endsWith('/report.html')) {
+    const cacheKey = url.pathname.includes('mobile_bundle.json') ? './data/mobile_bundle.json' : './report.html';
+    // Always try fresh data/report from network first, fall back to cached copy if offline
     event.respondWith(
       fetch(event.request, { cache: 'no-store' })
         .then((resp) => {
           const clone = resp.clone();
-          caches.open(CACHE_NAME).then((c) => c.put('./data/mobile_bundle.json', clone));
+          caches.open(CACHE_NAME).then((c) => c.put(cacheKey, clone));
           return resp;
         })
-        .catch(() => caches.match('./data/mobile_bundle.json'))
+        .catch(() => caches.match(cacheKey))
     );
     return;
   }

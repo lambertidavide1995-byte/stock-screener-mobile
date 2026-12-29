@@ -1,0 +1,1250 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Stock Screener Daily Brief — 2026-12-29</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: light-dark(#f4f6f9, #0b1120);
+    --surface: light-dark(#ffffff, #111827);
+    --surface-alt: light-dark(#f8fafc, #172033);
+    --ink: light-dark(#0f172a, #f1f5f9);
+    --ink-muted: light-dark(#475569, #94a3b8);
+    --border: light-dark(#e2e8f0, #1f2937);
+    --border-strong: light-dark(#cbd5e1, #334155);
+    --accent: light-dark(#059669, #10b981);
+    --accent-soft: light-dark(#ecfdf5, rgba(16, 185, 129, 0.16));
+    --blue: light-dark(#0284c7, #38bdf8);
+    --blue-soft: light-dark(#e0f2fe, rgba(56, 189, 248, 0.16));
+    --amber: light-dark(#b45309, #fbbf24);
+    --amber-soft: light-dark(#fef3c7, rgba(251, 191, 36, 0.16));
+    --red: light-dark(#b91c1c, #f87171);
+    --red-soft: light-dark(#fee2e2, rgba(248, 113, 113, 0.16));
+    --focus: light-dark(#047857, #34d399);
+    --scroll-thumb: light-dark(#94a3b8, #475569);
+    scrollbar-color: var(--scroll-thumb) transparent;
+  }
+  :root[data-theme="light"] { color-scheme: light; }
+  :root[data-theme="dark"] { color-scheme: dark; }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html {
+    scrollbar-gutter: stable;
+    scroll-padding-top: 4.5rem;
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    font-size: 0.92rem;
+    line-height: 1.56;
+    text-align: start;
+    -webkit-font-smoothing: antialiased;
+  }
+  :where(h2, h3, th) { text-wrap: balance; }
+  :where(p, li) { text-wrap: pretty; overflow-wrap: break-word; }
+  .sr-only {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  /* Compact 1-line sticky utility bar */
+  .util-bar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: color-mix(in oklab, var(--surface) 92%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .util-inner {
+    max-inline-size: 76rem;
+    margin-inline: auto;
+    padding: 0.55rem 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem 1rem;
+  }
+  .util-brand {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    font-size: 0.88rem;
+  }
+  .util-brand strong { font-weight: 800; letter-spacing: -0.015em; color: var(--ink); }
+  .util-meta { font-size: 0.78rem; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+  .util-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    overflow-x: auto;
+    max-inline-size: 100%;
+    scrollbar-width: none;
+  }
+  .util-nav::-webkit-scrollbar { display: none; }
+  .util-nav a {
+    text-decoration: none;
+    color: var(--ink-muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.32rem 0.62rem;
+    border-radius: 999px;
+    white-space: nowrap;
+    border: 1px solid transparent;
+  }
+  .util-nav a:hover { color: var(--ink); background: var(--surface-alt); border-color: var(--border); }
+  .util-nav a:focus-visible, .theme-btn:focus-visible, .sort-btn:focus-visible, .table-wrap:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+  .theme-btn {
+    appearance: none;
+    background: var(--surface-alt);
+    color: var(--ink);
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    min-block-size: 2rem;
+    padding: 0.25rem 0.72rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .theme-btn:hover { border-color: var(--accent); }
+
+  /* Main report paper */
+  .wrap {
+    max-inline-size: 76rem;
+    margin: 1.1rem auto 3rem;
+    padding-inline: 1.1rem;
+  }
+  .content {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.6rem 1.85rem 2rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  }
+  h2 {
+    font-size: clamp(1.12rem, 1rem + 0.5vw, 1.32rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 2rem 0 0.85rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  h2::before {
+    content: "";
+    inline-size: 4px;
+    block-size: 1.05em;
+    border-radius: 999px;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 1.35rem 0 0.55rem;
+    color: var(--ink);
+  }
+  h4 { font-size: 0.9rem; font-weight: 700; margin: 1rem 0 0.45rem; color: var(--ink-muted); }
+  p, li { max-inline-size: 86ch; }
+  ul, ol { padding-inline-start: 1.25rem; margin: 0.45rem 0 0.85rem; }
+  li { margin-bottom: 0.35rem; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 1.5rem 0; }
+
+  /* Setup catalyst cards */
+  .setup-card {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-inline-start: 3px solid var(--accent);
+    border-radius: 11px;
+    padding: 0.95rem 1.15rem;
+    margin: 0.85rem 0;
+  }
+  .setup-card h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 0.98rem;
+  }
+  .setup-card ul { margin-bottom: 0; }
+
+  /* Accessible sortable tables with sticky first column */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 0.65rem 0 1.2rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+  table.data-table {
+    width: 100%;
+    min-inline-size: 38rem;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 0.82rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .data-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: var(--surface-alt);
+    color: var(--ink-muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    border-bottom: 1px solid var(--border-strong);
+    padding: 0.6rem 0.68rem;
+    text-align: start;
+    white-space: nowrap;
+  }
+  .data-table thead th:has(> button) { padding: 0; }
+  .sort-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-transform: inherit;
+    letter-spacing: inherit;
+    width: 100%;
+    min-block-size: 2.2rem;
+    padding: 0.55rem 0.68rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.35rem;
+    cursor: pointer;
+    text-align: start;
+  }
+  .sort-btn:hover { color: var(--ink); background: color-mix(in oklab, var(--accent) 8%, transparent); }
+  .sort-ico { opacity: 0.45; font-size: 0.72rem; }
+  th[aria-sort="ascending"] .sort-ico,
+  th[aria-sort="descending"] .sort-ico { opacity: 1; color: var(--accent); }
+  th[aria-sort="ascending"] .sort-ico::after { content: " ↑"; }
+  th[aria-sort="descending"] .sort-ico::after { content: " ↓"; }
+  th[aria-sort] .sort-ico { font-size: 0; }
+  th[aria-sort] .sort-ico::after { font-size: 0.78rem; }
+
+  .data-table td {
+    padding: 0.54rem 0.68rem;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+    vertical-align: middle;
+  }
+  .data-table tbody tr:last-child td { border-bottom: none; }
+  .data-table tbody tr:nth-child(even) td { background: color-mix(in oklab, var(--surface-alt) 45%, var(--surface)); }
+  .data-table tbody tr:hover td { background: var(--accent-soft); }
+  .is-num { text-align: end; }
+  .cell-stop strong { color: var(--red); }
+  .cell-target strong { color: var(--accent); }
+
+  /* Inline code & semantic pills */
+  code {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    padding: 0.08rem 0.36rem;
+    border-radius: 5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.78rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.22rem;
+    padding: 0.14rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.3;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .pill-rock, .pill-up { background: var(--accent-soft); color: var(--accent); border-color: color-mix(in oklab, var(--accent) 30%, transparent); }
+  .pill-conf { background: var(--blue-soft); color: var(--blue); border-color: color-mix(in oklab, var(--blue) 30%, transparent); }
+  .pill-warn { background: var(--amber-soft); color: var(--amber); border-color: color-mix(in oklab, var(--amber) 30%, transparent); }
+  .pill-peak, .pill-down { background: var(--red-soft); color: var(--red); border-color: color-mix(in oklab, var(--red) 30%, transparent); }
+
+  /* Callouts */
+  .callout {
+    display: flex;
+    gap: 0.7rem;
+    align-items: flex-start;
+    background: var(--blue-soft);
+    border: 1px solid color-mix(in oklab, var(--blue) 28%, transparent);
+    border-inline-start: 4px solid var(--blue);
+    padding: 0.8rem 1rem;
+    border-radius: 9px;
+    margin: 0.85rem 0;
+    font-size: 0.86rem;
+  }
+  .callout-warning {
+    background: var(--amber-soft);
+    border-color: color-mix(in oklab, var(--amber) 28%, transparent);
+    border-inline-start-color: var(--amber);
+  }
+  .callout-caution {
+    background: var(--red-soft);
+    border-color: color-mix(in oklab, var(--red) 28%, transparent);
+    border-inline-start-color: var(--red);
+  }
+  .callout-ico { font-size: 1rem; line-height: 1.4; flex-shrink: 0; }
+
+  @media (max-width: 720px) {
+    .wrap { padding-inline: 0.55rem; margin-top: 0.65rem; }
+    .content { padding: 1.05rem 0.95rem; border-radius: 10px; }
+  }
+  @media (forced-colors: active) {
+    .pill, .setup-card, .callout { border: 1px solid CanvasText; }
+  }
+  @media print {
+    .util-bar { display: none; }
+    body { background: #fff; color: #000; }
+    .wrap { max-inline-size: 100%; margin: 0; padding: 0; }
+    .content { border: none; box-shadow: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+  <header class="util-bar">
+    <div class="util-inner">
+      <div class="util-brand">
+        <strong>Stock Screener · 2026-12-29</strong>
+        <span class="util-meta">Storico 5Y rolling · Build 2026-12-30 00:45</span>
+      </div>
+      <nav class="util-nav" aria-label="Salta alla sezione">
+        <a href="#1-riepilogo-universo-breadth-tecnica">Riepilogo Universo &amp; Br…</a><a href="#2-top-12-titoli-interessanti-int-1-ordinati-per-">Top 12 Titoli Interessa…</a><a href="#2b-persistenza-resilienza-del-segnale-ultime-10-">Persistenza &amp; Resilienz…</a><a href="#3-schede-operative-catalizzatori-verificati-top-">Schede Operative &amp; Cata…</a><a href="#4-sintesi-rapida-11-12-watchlist-operativa">Sintesi Rapida #11–#12…</a>
+      </nav>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Cambia tema chiaro o scuro">Tema: Auto</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="content">
+      <h2 id="1-riepilogo-universo-breadth-tecnica">1. Riepilogo Universo &amp; Breadth Tecnica</h2>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Tabella dati 1"><table id="tbl-1" class="data-table is-sortable"><thead><tr>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-1" command="--sort" aria-description="Ordinabile"><span>Metrica</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-1" command="--sort" aria-description="Ordinabile"><span>Valore</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-1" command="--sort" aria-description="Ordinabile"><span>Dettaglio</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Universo attivo / Analizzati</strong></td>
+<td class="is-num" data-value="906"><strong>906 / 885</strong></td>
+<td class="is-num" data-value="21">21 titoli esclusi per liquidità <code>&lt; $15M/g</code> o storico <code>&lt; 40</code> barre</td>
+</tr>
+<tr>
+<td><strong>Salute strutturale</strong></td>
+<td class="is-num" data-value="679"><strong>679</strong> (<code>76.7%</code>)</td>
+<td class="is-num" data-value="679">679 in trend sano vs 206 in <code>SLOW_DOWNTREND</code> (<code>23.3%</code>)</td>
+</tr>
+<tr>
+<td><strong>Setup interessanti (<code>int == 1</code>)</strong></td>
+<td class="is-num" data-value="75"><strong>75</strong> (<code>8.5%</code>)</td>
+<td class="is-num" data-value="68"><code>68</code> Uptrend · <code>5</code> Reclaim · <code>1</code> Base Awakening · <code>1</code> Range</td>
+</tr>
+<tr>
+<td><strong>Breakdown per Tier</strong></td>
+<td class="is-num">—</td>
+<td class="is-num" data-value="150">Core (<code>≥$150B</code>): <strong>16 / 98</strong> (<code>16.3%</code>) · Large (<code>$50–150B</code>): <strong>24 / 219</strong> (<code>11.0%</code>) · Mid (<code>$10–50B</code>): <strong>35 / 568</strong> (<code>6.2%</code>)</td>
+</tr>
+<tr>
+<td><strong>Universo ADR</strong></td>
+<td class="is-num" data-value="97"><strong>97</strong></td>
+<td class="is-num" data-value="2"><strong>2</strong> interessanti (<code>SKM</code> sc <code>70</code> <span class="pill pill-warn">≈ COMPRESSION</span>, <code>ONC</code> sc <code>68</code> <span class="pill pill-up">↑ UP_MIGRATION</span>)</td>
+</tr>
+<tr>
+<td><strong>Benchmark SPY</strong></td>
+<td class="is-num" data-value="736.27"><strong><code>$736.27</code></strong></td>
+<td class="is-num" data-value="1">1D <code>-0.31%</code> · 2W <code>+5.57%</code> · 1M <code>+1.09%</code> · 3M <code>-3.65%</code></td>
+</tr>
+</tbody></table></div>
+<h3>Distribuzione Regimi Multi-POC (1Y → 6M → 3M → 1M)</h3>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Tabella dati 2"><table id="tbl-2" class="data-table is-sortable"><thead><tr>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-2" command="--sort" aria-description="Ordinabile"><span>Regime Multi-POC</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-2" command="--sort" aria-description="Ordinabile"><span>Universo (<code>885</code>)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-2" command="--sort" aria-description="Ordinabile"><span>Quota</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-2" command="--sort" aria-description="Ordinabile"><span>Interessanti (<code>75</code>)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-2" command="--sort" aria-description="Ordinabile"><span>Lettura Strutturale</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+</tr></thead><tbody>
+<tr>
+<td><span class="pill pill-up">↑ UP_MIGRATION</span> (↑ Valore)</td>
+<td class="is-num" data-value="265">265</td>
+<td class="is-num" data-value="29.9">29.9%</td>
+<td class="is-num" data-value="53"><strong>53</strong> (<code>70.7%</code>)</td>
+<td>Regime dominante tra i setup selezionati</td>
+</tr>
+<tr>
+<td><span class="pill pill-warn">≈ COMPRESSION</span> (≈ Base)</td>
+<td class="is-num" data-value="199">199</td>
+<td class="is-num" data-value="22.5">22.5%</td>
+<td class="is-num" data-value="13"><strong>13</strong> (<code>17.3%</code>)</td>
+<td>Basi strette pronte a sbloccarsi su espansione volumi</td>
+</tr>
+<tr>
+<td><code>MIXED</code> (↔ Mista)</td>
+<td class="is-num" data-value="189">189</td>
+<td class="is-num" data-value="21.4">21.4%</td>
+<td class="is-num" data-value="0">0</td>
+<td>Nessuna direzionalità netta del baricentro volumi</td>
+</tr>
+<tr>
+<td><span class="pill pill-down">↓ DOWN_MIGRATION</span> (↓ Calo)</td>
+<td class="is-num" data-value="179">179</td>
+<td class="is-num" data-value="20.2">20.2%</td>
+<td class="is-num" data-value="0">0</td>
+<td>Vecchi nodi di volume sopra il prezzo come resistenze</td>
+</tr>
+<tr>
+<td><span class="pill pill-conf">↺ REVERSAL_UP</span> (↺ Risalita)</td>
+<td class="is-num" data-value="53">53</td>
+<td class="is-num" data-value="6.0">6.0%</td>
+<td class="is-num" data-value="9"><strong>9</strong> (<code>12.0%</code>)</td>
+<td>Recupero del POC 1M sopra il 3M dopo fase correttiva</td>
+</tr>
+</tbody></table></div>
+<h3>Rotazione Settoriale (ETF GICS vs SPY)</h3>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Tabella dati 3"><table id="tbl-3" class="data-table is-sortable"><thead><tr>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-3" command="--sort" aria-description="Ordinabile"><span>ETF</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-3" command="--sort" aria-description="Ordinabile"><span>Settore</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-3" command="--sort" aria-description="Ordinabile"><span>2W%</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-3" command="--sort" aria-description="Ordinabile"><span>1M%</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-3" command="--sort" aria-description="Ordinabile"><span>RS 1M vs SPY</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-3" command="--sort" aria-description="Ordinabile"><span>3M%</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-3" command="--sort" aria-description="Ordinabile"><span>RS 3M vs SPY</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-3" command="--sort" aria-description="Ordinabile"><span>Setup <code>int == 1</code></span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+</tr></thead><tbody>
+<tr>
+<td><strong>XLC</strong></td>
+<td>Communication Services</td>
+<td class="is-num" data-value="+6.59"><code>+6.59%</code></td>
+<td class="is-num" data-value="+7.95"><code>+7.95%</code></td>
+<td class="is-num" data-value="+6.9"><strong><code>+6.9pp</code></strong></td>
+<td class="is-num" data-value="+4.08"><code>+4.08%</code></td>
+<td class="is-num" data-value="+7.7"><code>+7.7pp</code></td>
+<td class="is-num" data-value="4">4</td>
+</tr>
+<tr>
+<td><strong>XLK</strong></td>
+<td>Information Technology</td>
+<td class="is-num" data-value="+8.56"><code>+8.56%</code></td>
+<td class="is-num" data-value="+3.84"><code>+3.84%</code></td>
+<td class="is-num" data-value="+2.8"><strong><code>+2.8pp</code></strong></td>
+<td class="is-num" data-value="-14.50"><code>-14.50%</code></td>
+<td class="is-num" data-value="-10.8"><code>-10.8pp</code></td>
+<td class="is-num" data-value="27"><strong>27</strong></td>
+</tr>
+<tr>
+<td><strong>XLE</strong></td>
+<td>Energy</td>
+<td class="is-num" data-value="+8.29"><code>+8.29%</code></td>
+<td class="is-num" data-value="+2.34"><code>+2.34%</code></td>
+<td class="is-num" data-value="+1.2"><strong><code>+1.2pp</code></strong></td>
+<td class="is-num" data-value="+2.55"><code>+2.55%</code></td>
+<td class="is-num" data-value="+6.2"><code>+6.2pp</code></td>
+<td class="is-num" data-value="5">5</td>
+</tr>
+<tr>
+<td><strong>XLI</strong></td>
+<td>Industrials</td>
+<td class="is-num" data-value="+4.30"><code>+4.30%</code></td>
+<td class="is-num" data-value="+2.16"><code>+2.16%</code></td>
+<td class="is-num" data-value="+1.1"><strong><code>+1.1pp</code></strong></td>
+<td class="is-num" data-value="0.00"><code>0.00%</code></td>
+<td class="is-num" data-value="+3.6"><code>+3.6pp</code></td>
+<td class="is-num" data-value="17"><strong>17</strong></td>
+</tr>
+<tr>
+<td><strong>XLRE</strong></td>
+<td>Real Estate</td>
+<td class="is-num" data-value="+3.05"><code>+3.05%</code></td>
+<td class="is-num" data-value="+1.65"><code>+1.65%</code></td>
+<td class="is-num" data-value="+0.6"><code>+0.6pp</code></td>
+<td class="is-num" data-value="+8.54"><code>+8.54%</code></td>
+<td class="is-num" data-value="+12.2"><code>+12.2pp</code></td>
+<td class="is-num" data-value="2">2</td>
+</tr>
+<tr>
+<td><strong>XLU</strong></td>
+<td>Utilities</td>
+<td class="is-num" data-value="+3.42"><code>+3.42%</code></td>
+<td class="is-num" data-value="-0.32"><code>-0.32%</code></td>
+<td class="is-num" data-value="-1.4"><code>-1.4pp</code></td>
+<td class="is-num" data-value="+9.77"><code>+9.77%</code></td>
+<td class="is-num" data-value="+13.4"><strong><code>+13.4pp</code></strong></td>
+<td class="is-num" data-value="1">1</td>
+</tr>
+<tr>
+<td><strong>XLY</strong></td>
+<td>Consumer Discretionary</td>
+<td class="is-num" data-value="+2.59"><code>+2.59%</code></td>
+<td class="is-num" data-value="-1.29"><code>-1.29%</code></td>
+<td class="is-num" data-value="-2.4"><code>-2.4pp</code></td>
+<td class="is-num" data-value="+8.49"><code>+8.49%</code></td>
+<td class="is-num" data-value="+12.1"><code>+12.1pp</code></td>
+<td class="is-num" data-value="3">3</td>
+</tr>
+<tr>
+<td><strong>XLV</strong></td>
+<td>Health Care</td>
+<td class="is-num" data-value="+1.86"><code>+1.86%</code></td>
+<td class="is-num" data-value="-1.35"><code>-1.35%</code></td>
+<td class="is-num" data-value="-2.4"><code>-2.4pp</code></td>
+<td class="is-num" data-value="+6.43"><code>+6.43%</code></td>
+<td class="is-num" data-value="+10.1"><code>+10.1pp</code></td>
+<td class="is-num" data-value="10">10</td>
+</tr>
+<tr>
+<td><strong>XLF</strong></td>
+<td>Financials</td>
+<td class="is-num" data-value="+4.30"><code>+4.30%</code></td>
+<td class="is-num" data-value="-2.08"><code>-2.08%</code></td>
+<td class="is-num" data-value="-3.2"><code>-3.2pp</code></td>
+<td class="is-num" data-value="+3.63"><code>+3.63%</code></td>
+<td class="is-num" data-value="+7.3"><code>+7.3pp</code></td>
+<td class="is-num" data-value="4">4</td>
+</tr>
+<tr>
+<td><strong>XLP</strong></td>
+<td>Consumer Staples</td>
+<td class="is-num" data-value="+0.21"><code>+0.21%</code></td>
+<td class="is-num" data-value="-3.71"><code>-3.71%</code></td>
+<td class="is-num" data-value="-4.8"><code>-4.8pp</code></td>
+<td class="is-num" data-value="+9.03"><code>+9.03%</code></td>
+<td class="is-num" data-value="+12.7"><code>+12.7pp</code></td>
+<td class="is-num" data-value="1">1</td>
+</tr>
+<tr>
+<td><strong>XLB</strong></td>
+<td>Materials</td>
+<td class="is-num" data-value="+1.79"><code>+1.79%</code></td>
+<td class="is-num" data-value="-4.16"><code>-4.16%</code></td>
+<td class="is-num" data-value="-5.2"><code>-5.2pp</code></td>
+<td class="is-num" data-value="+1.79"><code>+1.79%</code></td>
+<td class="is-num" data-value="+5.4"><code>+5.4pp</code></td>
+<td class="is-num" data-value="1">1</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Sintesi rotazione:</strong> leadership 1M concentrata su <strong>XLC</strong> (<code>+6.9pp</code>), rimbalzo rapido su <strong>XLK</strong> (<code>+8.56%</code> 2W, <code>+2.8pp</code> 1M dopo <code>-14.50%</code> 3M) e forza su <strong>XLE</strong> (<code>+8.29%</code> 2W) e <strong>XLI</strong> (<code>+1.1pp</code> 1M). I vincitori 3M difensivi (<strong>XLU</strong> <code>+13.4pp</code>, <strong>XLP</strong> <code>+12.7pp</code>, <strong>XLRE</strong> <code>+12.2pp</code>, <strong>XLY</strong> <code>+12.1pp</code>) consolidano a 1M. Quasi il <strong>59%</strong> dei setup interessanti si concentra in <strong>IT (27)</strong> e <strong>Industrials (17)</strong>, seguiti da <strong>Health Care (10)</strong>.</li>
+</ul>
+<h3>Confronto con Seduta Precedente &amp; Delta Universo</h3>
+<ul>
+<li><strong>Confronto report giornalieri (<code>reports/daily/</code>):</strong> nessun report di una seduta di borsa precedente è archiviato in <code>reports/daily/</code> (primo brief giornaliero completo per il <code>2026-12-29</code>). Il delta puntuale di punteggio (<code>Δsc</code>) e i cambi di regime Multi-POC verranno tracciati dalla prossima seduta utile.</li>
+<li><strong>Nuovi ingressi universo ≥ $10B (<code>radar_runs</code> vs <code>2026-12-23</code>, +7 nel run delle <code>23:03</code>):</strong> <code>AM</code>, <code>BWA</code>, <code>FLEXV</code>, <code>LFUS</code>, <code>OC</code>, <code>PAYP</code>, <code>STN</code>. Nessuno rientra ancora nei setup <code>int == 1</code>; il più vicino è <code>LFUS</code> (<code>sc=69</code>, <span class="pill pill-conf">↺ REVERSAL_UP</span> + <code>CLUSTER</code>, <code>RS 1M +2.4pp</code>), seguito da <code>OC</code> e <code>STN</code> (<code>sc=59</code>). (<code>FLEXV</code> e <code>PAYP</code> non risultano negli 885 analizzati per filtri di liquidità/storico barre.)</li>
+<li><strong>Uscite universo ≥ $10B (−3 vs <code>2026-12-23</code>):</strong> <code>DRS</code>, <code>SNAP</code>, <code>ZETA</code>.</li>
+<li><strong>Nota tecnica di build:</strong> il presente ricalcolo delle <code>23:19</code> è il secondo run odierno rispetto al run delle <code>23:03</code> e riporta quindi <code>0</code> ingressi / <code>0</code> uscite incrementali nei KPI di <code>screener_radar.json</code>.</li>
+</ul>
+<hr>
+<h2 id="2-top-12-titoli-interessanti-int-1-ordinati-per-">2. Top 12 Titoli Interessanti (<code>int == 1</code>, ordinati per Score &amp; RS 1M)</h2>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Tabella dati 4"><table id="tbl-4" class="data-table is-sortable"><thead><tr>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-4" command="--sort" aria-description="Ordinabile"><span>#</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-4" command="--sort" aria-description="Ordinabile"><span>Ticker</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-4" command="--sort" aria-description="Ordinabile"><span>Settore · Tier (Cap)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-4" command="--sort" aria-description="Ordinabile"><span>Prezzo (1D / 5D)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-4" command="--sort" aria-description="Ordinabile"><span>Score</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-4" command="--sort" aria-description="Ordinabile"><span>Migrazione Multi-POC</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-4" command="--sort" aria-description="Ordinabile"><span>Trend · Zona</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-4" command="--sort" aria-description="Ordinabile"><span>RS 1M / 3M</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-4" command="--sort" aria-description="Ordinabile"><span>RVOL 1D / 3D · RSI</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+</tr></thead><tbody>
+<tr>
+<td class="is-num" data-value="1">1</td>
+<td><strong>IONQ</strong></td>
+<td class="is-num" data-value="13.7">IT · Mid (<code>$13.7B</code>)</td>
+<td class="is-num" data-value="32.05"><code>$32.05</code> (<code>+8.39%</code> / <code>-11.54%</code>)</td>
+<td class="is-num" data-value="100"><strong>100</strong></td>
+<td class="is-num" data-value="3.4"><span class="pill pill-warn">≈ COMPRESSION</span> (<code>3.4%</code> / <code>0.4 ATR</code>)</td>
+<td class="is-num" data-value="5"><code>BASE_AWAKENING</code> · <code>CLUSTER</code> (5 liv.)</td>
+<td class="is-num" data-value="+27.3"><code>+27.3pp</code> / <code>-23.4pp</code></td>
+<td class="is-num" data-value="2.75"><strong><code>2.75×</code></strong> / <code>0.91×</code> · <code>52.8</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="2">2</td>
+<td><strong>BEP</strong></td>
+<td class="is-num" data-value="23.2">Util. · Mid (<code>$23.2B</code>)</td>
+<td class="is-num" data-value="37.07"><code>$37.07</code> (<code>+6.92%</code> / <code>+2.15%</code>)</td>
+<td class="is-num" data-value="88"><strong>88</strong></td>
+<td class="is-num" data-value="+4.7"><span class="pill pill-conf">↺ REVERSAL_UP</span> (<code>+4.7 ATR</code>)</td>
+<td class="is-num" data-value="36.55"><code>UPTREND</code> · <code>VAH_BREAK</code> (<code>$36.55</code>)</td>
+<td class="is-num" data-value="+17.2"><code>+17.2pp</code> / <code>+36.0pp</code></td>
+<td class="is-num" data-value="1.50"><strong><code>1.50×</code></strong> / <strong><code>3.64×</code></strong> · <code>67.4</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="3">3</td>
+<td><strong>CVNA</strong></td>
+<td class="is-num" data-value="88.2">Discr. · Large (<code>$88.2B</code>)</td>
+<td class="is-num" data-value="79.76"><code>$79.76</code> (<code>-0.20%</code> / <code>-1.59%</code>)</td>
+<td class="is-num" data-value="76"><strong>76</strong></td>
+<td class="is-num" data-value="+5.3"><span class="pill pill-up">↑ UP_MIGRATION</span> (<code>+5.3 ATR</code>)</td>
+<td class="is-num" data-value="79.27"><code>UPTREND</code> · <code>POC_AREA</code> (<code>$79.27</code>)</td>
+<td class="is-num" data-value="+12.7"><code>+12.7pp</code> / <code>+29.0pp</code></td>
+<td class="is-num" data-value="1.57"><strong><code>1.57×</code></strong> / <code>0.57×</code> · <code>60.5</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="4">4</td>
+<td><strong>TPR</strong></td>
+<td class="is-num" data-value="25.7">Discr. · Mid (<code>$25.7B</code>)</td>
+<td class="is-num" data-value="133.83"><code>$133.83</code> (<code>+2.29%</code> / <code>+8.68%</code>)</td>
+<td class="is-num" data-value="75"><strong>75</strong></td>
+<td class="is-num" data-value="+1.3"><span class="pill pill-conf">↺ REVERSAL_UP</span> (<code>+1.3 ATR</code>)</td>
+<td class="is-num" data-value="129.77"><code>RECLAIM</code> · <code>VAH_BREAK</code> (<code>$129.77</code>)</td>
+<td class="is-num" data-value="+3.5"><code>+3.5pp</code> / <code>+20.9pp</code></td>
+<td class="is-num" data-value="1.11"><strong><code>1.11×</code></strong> / <strong><code>1.64×</code></strong> · <code>64.1</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="5">5</td>
+<td><strong>SNOW</strong></td>
+<td class="is-num" data-value="107.7">IT · Large (<code>$107.7B</code>)</td>
+<td class="is-num" data-value="303.62"><code>$303.62</code> (<code>+0.43%</code> / <code>+2.26%</code>)</td>
+<td class="is-num" data-value="74"><strong>74</strong></td>
+<td class="is-num" data-value="+9.8"><span class="pill pill-up">↑ UP_MIGRATION</span> (<code>+9.8 ATR</code>)</td>
+<td class="is-num" data-value="3"><code>UPTREND</code> · <code>CLUSTER</code> (3 liv.)</td>
+<td class="is-num" data-value="+8.8"><code>+8.8pp</code> / <code>-4.4pp</code></td>
+<td class="is-num" data-value="0.64"><code>0.64×</code> / <code>0.55×</code> · <code>57.0</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="6">6</td>
+<td><strong>APH</strong></td>
+<td class="is-num" data-value="195.1">IT · Core (<code>$195.1B</code>)</td>
+<td class="is-num" data-value="78.38"><code>$78.38</code> (<code>-0.78%</code> / <code>-1.05%</code>)</td>
+<td class="is-num" data-value="73"><strong>73</strong></td>
+<td class="is-num" data-value="+1.6"><span class="pill pill-up">↑ UP_MIGRATION</span> (<code>+1.6 ATR</code>)</td>
+<td class="is-num" data-value="4"><code>UPTREND</code> · <code>CLUSTER</code> (4 liv.)</td>
+<td class="is-num" data-value="+3.2"><code>+3.2pp</code> / <code>-3.4pp</code></td>
+<td class="is-num" data-value="0.45"><code>0.45×</code> / <code>0.48×</code> · <code>52.2</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="7">7</td>
+<td><strong>CSCO</strong></td>
+<td class="is-num" data-value="521.2">IT · Core (<code>$521.2B</code>)</td>
+<td class="is-num" data-value="134.95"><code>$134.95</code> (<code>+2.08%</code> / <code>+2.62%</code>)</td>
+<td class="is-num" data-value="72"><strong>72</strong></td>
+<td class="is-num" data-value="+12.2"><span class="pill pill-up">↑ UP_MIGRATION</span> (<code>+12.2 ATR</code>)</td>
+<td class="is-num" data-value="133.91"><code>UPTREND</code> · <code>VAH_BREAK</code> (<code>$133.91</code>)</td>
+<td class="is-num" data-value="+38.0"><strong><code>+38.0pp</code></strong> / <code>+29.8pp</code></td>
+<td class="is-num" data-value="0.59"><code>0.59×</code> / <code>0.74×</code> · <code>76.2</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="8">8</td>
+<td><strong>PANW</strong></td>
+<td class="is-num" data-value="410.6">IT · Core (<code>$410.6B</code>)</td>
+<td class="is-num" data-value="507.71"><code>$507.71</code> (<code>+1.52%</code> / <code>+2.93%</code>)</td>
+<td class="is-num" data-value="72"><strong>72</strong></td>
+<td class="is-num" data-value="+14.8"><span class="pill pill-up">↑ UP_MIGRATION</span> (<code>+14.8 ATR</code>)</td>
+<td class="is-num" data-value="499.14"><code>UPTREND</code> · <code>VAH_BREAK</code> (<code>$499.14</code>)</td>
+<td class="is-num" data-value="+37.3"><strong><code>+37.3pp</code></strong> / <code>+34.4pp</code></td>
+<td class="is-num" data-value="0.81"><code>0.81×</code> / <code>0.47×</code> · <code>73.3</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="9">9</td>
+<td><strong>ANET</strong></td>
+<td class="is-num" data-value="296.5">IT · Core (<code>$296.5B</code>)</td>
+<td class="is-num" data-value="232.72"><code>$232.72</code> (<code>-0.84%</code> / <code>+0.89%</code>)</td>
+<td class="is-num" data-value="72"><strong>72</strong></td>
+<td class="is-num" data-value="+5.7"><span class="pill pill-up">↑ UP_MIGRATION</span> (<code>+5.7 ATR</code>)</td>
+<td class="is-num" data-value="220.65"><code>UPTREND</code> · <code>VAH_BREAK</code> (<code>$220.65</code>)</td>
+<td class="is-num" data-value="+32.1"><strong><code>+32.1pp</code></strong> / <code>+18.4pp</code></td>
+<td class="is-num" data-value="0.65"><code>0.65×</code> / <code>0.60×</code> · <code>67.7</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="10">10</td>
+<td><strong>SHOP</strong></td>
+<td class="is-num" data-value="231.1">Ind.† · Core (<code>$231.1B</code>)</td>
+<td class="is-num" data-value="177.28"><code>$177.28</code> (<code>+1.26%</code> / <code>+2.09%</code>)</td>
+<td class="is-num" data-value="72"><strong>72</strong></td>
+<td class="is-num" data-value="+5.7"><span class="pill pill-up">↑ UP_MIGRATION</span> (<code>+5.7 ATR</code>)</td>
+<td class="is-num" data-value="173.22"><code>UPTREND</code> · <code>VAH_BREAK</code> (<code>$173.22</code>)</td>
+<td class="is-num" data-value="+23.9"><code>+23.9pp</code> / <code>+23.2pp</code></td>
+<td class="is-num" data-value="0.28"><code>0.28×</code> / <code>0.64×</code> · <code>65.7</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="11">11</td>
+<td><strong>META</strong></td>
+<td class="is-num" data-value="1863.8">Comm. · Core (<code>$1,863.8B</code>)</td>
+<td class="is-num" data-value="722.07"><code>$722.07</code> (<code>-0.97%</code> / <code>-0.06%</code>)</td>
+<td class="is-num" data-value="72"><strong>72</strong></td>
+<td class="is-num" data-value="+2.2"><span class="pill pill-up">↑ UP_MIGRATION</span> (<code>+2.2 ATR</code>)</td>
+<td class="is-num" data-value="700.77"><code>UPTREND</code> · <code>VAH_BREAK</code> (<code>$700.77</code>)</td>
+<td class="is-num" data-value="+13.7"><code>+13.7pp</code> / <code>+1.4pp</code></td>
+<td class="is-num" data-value="0.61"><code>0.61×</code> / <code>0.53×</code> · <code>63.0</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="12">12</td>
+<td><strong>GE</strong></td>
+<td class="is-num" data-value="371.2">Ind. · Core (<code>$371.2B</code>)</td>
+<td class="is-num" data-value="354.47"><code>$354.47</code> (<code>-1.33%</code> / <code>+1.50%</code>)</td>
+<td class="is-num" data-value="72"><strong>72</strong></td>
+<td class="is-num" data-value="+3.2"><span class="pill pill-conf">↺ REVERSAL_UP</span> (<code>+3.2 ATR</code>)</td>
+<td class="is-num" data-value="348.26"><code>UPTREND</code> · <code>VAH_BREAK</code> (<code>$348.26</code>)</td>
+<td class="is-num" data-value="+8.3"><code>+8.3pp</code> / <code>+15.2pp</code></td>
+<td class="is-num" data-value="0.60"><code>0.60×</code> / <code>0.69×</code> · <code>59.5</code></td>
+</tr>
+</tbody></table></div>
+<p><em>†Nota classificazione: <code>SHOP</code> (e-commerce/pagamenti) è mappata su <code>Industrials / XLI</code> dallo scanner sorgente. A pari punteggio <code>sc=72</code> figura anche <code>#13 TMO</code> (<code>$729.65</code>, <span class="pill pill-up">↑ UP_MIGRATION</span>, <code>VAH_BREAK</code>, <code>RS 1M +5.7pp</code>, <code>RVOL 0.56×</code>).</em></p>
+<h3>Livelli Operativi (Struttura 5Y): Limiti a Ribasso della Rottura, Target (T1 / T2) &amp; R:R</h3>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Tabella dati 5"><table id="tbl-5" class="data-table is-sortable"><thead><tr>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-5" command="--sort" aria-description="Ordinabile"><span>#</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-5" command="--sort" aria-description="Ordinabile"><span>Ticker</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-5" command="--sort" aria-description="Ordinabile"><span>Prezzo</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-5" command="--sort" aria-description="Ordinabile"><span>Persistenza (10g)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-5" command="--sort" aria-description="Ordinabile"><span>POC 5Y / 3Y / 1Y</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-5" command="--sort" aria-description="Ordinabile"><span>Limite Rottura Tattico (<code>Stop T</code>)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-5" command="--sort" aria-description="Ordinabile"><span>Limite Rottura Strutturale (<code>Stop S</code>)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-5" command="--sort" aria-description="Ordinabile"><span>Target 1 (<code>T1</code>)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-5" command="--sort" aria-description="Ordinabile"><span>Target 2 (<code>T2</code>)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-5" command="--sort" aria-description="Ordinabile"><span>R:R (<code>T1 / T2</code>)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+</tr></thead><tbody>
+<tr>
+<td class="is-num" data-value="1">1</td>
+<td><strong>IONQ</strong></td>
+<td class="is-num" data-value="32.05"><code>$32.05</code></td>
+<td class="is-num" data-value="4"><span class="pill pill-warn">▲ IN RAFF.</span> (<code>4/10</code>, stk 1)</td>
+<td class="is-num" data-value="40.2"><code>$40.2 / $41.4 / $33.0</code></td>
+<td class="is-num cell-stop" data-value="30.28"><strong><code>$30.28</code></strong> (<code>-5.5%</code> · Sotto EMA21)</td>
+<td class="is-num cell-stop" data-value="28.15"><code>$28.15</code> (<code>-12.2%</code> · Sotto VAL 1M)</td>
+<td class="is-num cell-target" data-value="34.45"><strong><code>$34.45</code></strong> (<code>+7.5%</code> · VAH 1M)</td>
+<td class="is-num cell-target" data-value="40.20"><code>$40.20</code> (<code>+25.4%</code> · <strong>POC 5Y</strong>)</td>
+<td class="is-num" data-value="1.4"><code>1.4× / 4.6×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="2">2</td>
+<td><strong>BEP</strong></td>
+<td class="is-num" data-value="37.07"><code>$37.07</code></td>
+<td class="is-num" data-value="8"><strong><span class="pill pill-rock">★ ROCCIA</span></strong> (<code>8/10</code>, stk 3)</td>
+<td class="is-num" data-value="28.4"><code>$28.4 / $28.5 / $34.6</code></td>
+<td class="is-num cell-stop" data-value="36.23"><strong><code>$36.23</code></strong> (<code>-2.3%</code> · Sotto VAH 1M)</td>
+<td class="is-num cell-stop" data-value="34.23"><code>$34.23</code> (<code>-7.7%</code> · Sotto POC 1Y)</td>
+<td class="is-num cell-target" data-value="39.65"><strong><code>$39.65</code></strong> (<code>+7.0%</code> · Est. +2.0 ATR)</td>
+<td class="is-num cell-target" data-value="41.95"><code>$41.95</code> (<code>+13.2%</code> · <strong>Max 5Y</strong>)</td>
+<td class="is-num" data-value="3.1"><code>3.1× / 5.8×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="3">3</td>
+<td><strong>CVNA</strong></td>
+<td class="is-num" data-value="79.76"><code>$79.76</code></td>
+<td class="is-num" data-value="7"><span class="pill pill-conf">● CONFERMATO</span> (<code>7/10</code>, stk 1)</td>
+<td class="is-num" data-value="1.6"><code>$1.6 / $9.0 / $65.7</code></td>
+<td class="is-num cell-stop" data-value="76.42"><strong><code>$76.42</code></strong> (<code>-4.2%</code> · Sotto EMA21)</td>
+<td class="is-num cell-stop" data-value="73.62"><code>$73.62</code> (<code>-7.7%</code> · Sotto VAL 1M)</td>
+<td class="is-num cell-target" data-value="84.85"><strong><code>$84.85</code></strong> (<code>+6.4%</code> · Est. +2.0 ATR)</td>
+<td class="is-num cell-target" data-value="97.38"><code>$97.38</code> (<code>+22.1%</code> · Max 52w)</td>
+<td class="is-num" data-value="1.5"><code>1.5× / 5.3×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="4">4</td>
+<td><strong>TPR</strong></td>
+<td class="is-num" data-value="133.83"><code>$133.83</code></td>
+<td class="is-num" data-value="3"><span class="pill pill-warn">▲ IN RAFF.</span> (<code>3/10</code>, stk 2)</td>
+<td class="is-num" data-value="42.1"><code>$42.1 / $42.0 / $130.7</code></td>
+<td class="is-num cell-stop" data-value="128.73"><strong><code>$128.73</code></strong> (<code>-3.8%</code> · Sotto VAH 1M)</td>
+<td class="is-num cell-stop" data-value="123.89"><code>$123.89</code> (<code>-7.4%</code> · Sotto EMA50)</td>
+<td class="is-num cell-target" data-value="145.32"><strong><code>$145.32</code></strong> (<code>+8.6%</code> · VAH 1Y)</td>
+<td class="is-num cell-target" data-value="151.59"><code>$151.59</code> (<code>+13.3%</code> · Est. VA/+3.8 ATR)</td>
+<td class="is-num" data-value="2.3"><code>2.3× / 3.5×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="5">5</td>
+<td><strong>SNOW</strong></td>
+<td class="is-num" data-value="303.62"><code>$303.62</code></td>
+<td class="is-num" data-value="8"><strong><span class="pill pill-rock">★ ROCCIA</span></strong> (<code>8/10</code>, stk <strong>8</strong>)</td>
+<td class="is-num" data-value="154.2"><code>$154.2 / $162.0 / $174.9</code></td>
+<td class="is-num cell-stop" data-value="295.65"><strong><code>$295.65</code></strong> (<code>-2.6%</code> · Sotto AVWAP Q)</td>
+<td class="is-num cell-stop" data-value="276.39"><code>$276.39</code> (<code>-9.0%</code> · Sotto VAL 1M)</td>
+<td class="is-num cell-target" data-value="328.16"><strong><code>$328.16</code></strong> (<code>+8.1%</code> · Est. +2.0 ATR)</td>
+<td class="is-num cell-target" data-value="384.56"><code>$384.56</code> (<code>+26.7%</code> · Max 52w)</td>
+<td class="is-num" data-value="3.1"><code>3.1× / 10.2×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="6">6</td>
+<td><strong>APH</strong></td>
+<td class="is-num" data-value="78.38"><code>$78.38</code></td>
+<td class="is-num" data-value="6"><span class="pill pill-conf">● CONFERMATO</span> (<code>6/10</code>, stk 1)</td>
+<td class="is-num" data-value="18.7"><code>$18.7 / $33.9 / $73.3</code></td>
+<td class="is-num cell-stop" data-value="76.71"><strong><code>$76.71</code></strong> (<code>-2.1%</code> · Sotto POC 1M)</td>
+<td class="is-num cell-stop" data-value="75.20"><code>$75.20</code> (<code>-4.1%</code> · Sotto EMA200)</td>
+<td class="is-num cell-target" data-value="82.55"><strong><code>$82.55</code></strong> (<code>+5.3%</code> · VAH 3M)</td>
+<td class="is-num cell-target" data-value="89.93"><code>$89.93</code> (<code>+14.7%</code> · Max 52w)</td>
+<td class="is-num" data-value="2.5"><code>2.5× / 6.9×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="7">7</td>
+<td><strong>CSCO</strong></td>
+<td class="is-num" data-value="134.95"><code>$134.95</code></td>
+<td class="is-num" data-value="6"><span class="pill pill-conf">● CONFERMATO</span> (<code>6/10</code>, stk 4)</td>
+<td class="is-num" data-value="48.1"><code>$48.1 / $49.2 / $78.3</code></td>
+<td class="is-num cell-stop" data-value="130.77"><strong><code>$130.77</code></strong> (<code>-3.1%</code> · Sotto POC 1M)</td>
+<td class="is-num cell-stop" data-value="113.65"><code>$113.65</code> (<code>-15.8%</code> · Sotto VAL 1M)</td>
+<td class="is-num cell-target" data-value="143.70"><strong><code>$143.70</code></strong> (<code>+6.5%</code> · Blue Sky 5Y)</td>
+<td class="is-num cell-target" data-value="153.08"><code>$153.08</code> (<code>+13.4%</code> · Est. VA/+3.8 ATR)</td>
+<td class="is-num" data-value="2.1"><code>2.1× / 4.3×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="8">8</td>
+<td><strong>PANW</strong></td>
+<td class="is-num" data-value="507.71"><code>$507.71</code></td>
+<td class="is-num" data-value="5"><span class="pill pill-warn">▲ IN RAFF.</span> (<code>5/10</code>, stk 2)</td>
+<td class="is-num" data-value="86.1"><code>$86.1 / $166.0 / $163.0</code></td>
+<td class="is-num cell-stop" data-value="494.17"><strong><code>$494.17</code></strong> (<code>-2.7%</code> · Sotto VAH 1M)</td>
+<td class="is-num cell-stop" data-value="431.18"><code>$431.18</code> (<code>-15.1%</code> · Sotto VAL 1M)</td>
+<td class="is-num cell-target" data-value="547.49"><strong><code>$547.49</code></strong> (<code>+7.8%</code> · Blue Sky 5Y)</td>
+<td class="is-num cell-target" data-value="579.32"><code>$579.32</code> (<code>+14.1%</code> · Est. VA/+3.8 ATR)</td>
+<td class="is-num" data-value="2.9"><code>2.9× / 5.3×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="9">9</td>
+<td><strong>ANET</strong></td>
+<td class="is-num" data-value="232.72"><code>$232.72</code></td>
+<td class="is-num" data-value="5"><span class="pill pill-conf">● CONFERMATO</span> (<code>5/10</code>, stk 3)</td>
+<td class="is-num" data-value="31.9"><code>$31.9 / $66.1 / $141.4</code></td>
+<td class="is-num cell-stop" data-value="222.64"><strong><code>$222.64</code></strong> (<code>-4.3%</code> · Sotto EMA9)</td>
+<td class="is-num cell-stop" data-value="197.53"><code>$197.53</code> (<code>-15.1%</code> · Sotto EMA50)</td>
+<td class="is-num cell-target" data-value="251.47"><strong><code>$251.47</code></strong> (<code>+8.1%</code> · Est. +2.0 ATR)</td>
+<td class="is-num cell-target" data-value="266.47"><code>$266.47</code> (<code>+14.5%</code> · Est. VA/+3.8 ATR)</td>
+<td class="is-num" data-value="1.9"><code>1.9× / 3.4×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="10">10</td>
+<td><strong>SHOP</strong></td>
+<td class="is-num" data-value="177.28"><code>$177.28</code></td>
+<td class="is-num" data-value="9"><strong><span class="pill pill-rock">★ ROCCIA</span></strong> (<code>9/10</code>, stk 1)</td>
+<td class="is-num" data-value="36.6"><code>$36.6 / $112.3 / $117.8</code></td>
+<td class="is-num cell-stop" data-value="171.08"><strong><code>$171.08</code></strong> (<code>-3.5%</code> · Sotto VAH 1M)</td>
+<td class="is-num cell-stop" data-value="164.37"><code>$164.37</code> (<code>-7.3%</code> · Sotto POC 3M)</td>
+<td class="is-num cell-target" data-value="194.42"><strong><code>$194.42</code></strong> (<code>+9.7%</code> · Est. +2.0 ATR)</td>
+<td class="is-num cell-target" data-value="208.12"><code>$208.12</code> (<code>+17.4%</code> · Est. VA/+3.8 ATR)</td>
+<td class="is-num" data-value="2.8"><code>2.8× / 5.0×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="11">11</td>
+<td><strong>META</strong></td>
+<td class="is-num" data-value="722.07"><code>$722.07</code></td>
+<td class="is-num" data-value="3"><span class="pill pill-conf">● CONFERMATO</span> (<code>3/10</code>, stk 1)</td>
+<td class="is-num" data-value="195.6"><code>$195.6 / $610.9 / $614.4</code></td>
+<td class="is-num cell-stop" data-value="707.69"><strong><code>$707.69</code></strong> (<code>-2.0%</code> · Sotto EMA9)</td>
+<td class="is-num cell-stop" data-value="661.24"><code>$661.24</code> (<code>-8.4%</code> · Sotto EMA50)</td>
+<td class="is-num cell-target" data-value="779.82"><strong><code>$779.82</code></strong> (<code>+8.0%</code> · Max 52w)</td>
+<td class="is-num cell-target" data-value="813.00"><code>$813.00</code> (<code>+12.6%</code> · Est. VA/+3.8 ATR)</td>
+<td class="is-num" data-value="4.0"><code>4.0× / 6.3×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="12">12</td>
+<td><strong>GE</strong></td>
+<td class="is-num" data-value="354.47"><code>$354.47</code></td>
+<td class="is-num" data-value="6"><span class="pill pill-conf">● CONFERMATO</span> (<code>6/10</code>, stk 4)</td>
+<td class="is-num" data-value="26.5"><code>$26.5 / $166.0 / $315.4</code></td>
+<td class="is-num cell-stop" data-value="347.55"><strong><code>$347.55</code></strong> (<code>-2.0%</code> · Sotto EMA9)</td>
+<td class="is-num cell-stop" data-value="330.81"><code>$330.81</code> (<code>-6.7%</code> · Sotto EMA50)</td>
+<td class="is-num cell-target" data-value="372.94"><strong><code>$372.94</code></strong> (<code>+5.2%</code> · Est. +2.0 ATR)</td>
+<td class="is-num cell-target" data-value="388.84"><code>$388.84</code> (<code>+9.7%</code> · Max 52w)</td>
+<td class="is-num" data-value="2.7"><code>2.7× / 5.0×</code></td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><span class="callout-ico" aria-hidden="true">ℹ</span><div><strong>Come leggere i livelli (database rolling 5Y: <code>2021-12-30 → 2026-12-29</code>):</strong> <code>Stop T</code> è il limite a ribasso che invalida la rottura/rimbalzo tattico (buffer <code>−0.25 ATR</code> sotto il supporto chiave); <code>Stop S</code> è il livello di rottura strutturale (include ancore <code>3Y/5Y</code> ed <code>EMA200</code> su 5 anni); <code>T1</code> e <code>T2</code> agganciano resistenze strutturali reali fino a <code>5Y</code> (<code>VAH</code>, <code>POC 5Y</code>, <code>Max 5Y</code> — nota come <code>IONQ</code> veda il vero muro <code>POC 5Y</code> a <code>$40.20</code> e <code>BEP</code> il <code>Max 5Y</code> a <code>$41.95</code>); <code>Blue Sky 5Y</code> compare solo sui veri massimi quinquennali (<code>CSCO</code>, <code>PANW</code>).</div></div>
+<hr>
+<h2 id="2b-persistenza-resilienza-del-segnale-ultime-10-">2B. Persistenza &amp; Resilienza del Segnale (Ultime 10 Sedute: 15–29 Dic)</h2>
+<p>Per distinguere i titoli che <strong>confermano stabilmente un punteggio alto</strong> su più sedute dai picchi isolati di giornata (come <code>IONQ</code>, salito oggi da <code>0 → 100</code> sull&#x27;annuncio indice), la tabella ordina i titoli più resilienti per continuità, streak e stabilità del range di punteggio:</p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Tabella dati 6"><table id="tbl-6" class="data-table is-sortable"><thead><tr>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>#</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>Ticker</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>Settore</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>Badge</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>Giorni <code>int</code> (5g / 10g)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>Streak</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>Media 5g (Range)</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>Score Oggi</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>Stop Tattico</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>Target T1</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-6" command="--sort" aria-description="Ordinabile"><span>R:R</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+</tr></thead><tbody>
+<tr>
+<td class="is-num" data-value="1">1</td>
+<td><strong>MOD</strong></td>
+<td>Industrials</td>
+<td><strong><span class="pill pill-rock">★ ROCCIA</span></strong></td>
+<td class="is-num" data-value="5"><code>5/5</code> · <strong><code>10/10</code></strong></td>
+<td class="is-num" data-value="10"><strong>10g</strong></td>
+<td class="is-num" data-value="70.0"><code>70.0</code> (<code>70–70</code>)</td>
+<td class="is-num" data-value="70"><code>70</code> (<code>+0</code>)</td>
+<td class="is-num cell-stop" data-value="250.79"><code>$250.79</code> (<code>-1.2%</code>)</td>
+<td class="is-num cell-target" data-value="266.18"><code>$266.18</code> (<code>+4.9%</code>)</td>
+<td class="is-num" data-value="4.2"><strong><code>4.2×</code></strong></td>
+</tr>
+<tr>
+<td class="is-num" data-value="2">2</td>
+<td><strong>MRNA</strong></td>
+<td>Health Care</td>
+<td><span class="pill pill-conf">● CONFERMATO</span></td>
+<td class="is-num" data-value="5"><code>5/5</code> · <strong><code>10/10</code></strong></td>
+<td class="is-num" data-value="10"><strong>10g</strong></td>
+<td class="is-num" data-value="63.8"><code>63.8</code> (<code>63–64</code>)</td>
+<td class="is-num" data-value="64"><code>64</code> (<code>+1</code>)</td>
+<td class="is-num cell-stop" data-value="236.64"><code>$236.64</code> (<code>-5.7%</code>)</td>
+<td class="is-num cell-target" data-value="282.50"><code>$282.50</code> (<code>+12.5%</code>)</td>
+<td class="is-num" data-value="2.2"><code>2.2×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="3">3</td>
+<td><strong>IBM</strong></td>
+<td>IT</td>
+<td><strong><span class="pill pill-rock">★ ROCCIA</span></strong></td>
+<td class="is-num" data-value="5"><code>5/5</code> · <strong><code>9/10</code></strong></td>
+<td class="is-num" data-value="9"><strong>9g</strong></td>
+<td class="is-num" data-value="68.0"><code>68.0</code> (<code>68–68</code>)</td>
+<td class="is-num" data-value="68"><code>68</code> (<code>+0</code>)</td>
+<td class="is-num cell-stop" data-value="279.18"><code>$279.18</code> (<code>-1.9%</code>)</td>
+<td class="is-num cell-target" data-value="296.09"><code>$296.09</code> (<code>+4.1%</code>)</td>
+<td class="is-num" data-value="2.2"><code>2.2×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="4">4</td>
+<td><strong>AXON</strong></td>
+<td>Industrials</td>
+<td><span class="pill pill-conf">● CONFERMATO</span></td>
+<td class="is-num" data-value="5"><code>5/5</code> · <strong><code>9/10</code></strong></td>
+<td class="is-num" data-value="9"><strong>9g</strong></td>
+<td class="is-num" data-value="68.0"><code>68.0</code> (<code>68–68</code>)</td>
+<td class="is-num" data-value="68"><code>68</code> (<code>+0</code>)</td>
+<td class="is-num cell-stop" data-value="399.21"><code>$399.21</code> (<code>-7.1%</code>)</td>
+<td class="is-num cell-target" data-value="457.43"><code>$457.43</code> (<code>+6.5%</code>)</td>
+<td class="is-num" data-value="0.9"><code>0.9×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="5">5</td>
+<td><strong>V</strong></td>
+<td>Financials</td>
+<td><span class="pill pill-conf">● CONFERMATO</span></td>
+<td class="is-num" data-value="5"><code>5/5</code> · <strong><code>9/10</code></strong></td>
+<td class="is-num" data-value="8"><strong>8g</strong></td>
+<td class="is-num" data-value="68.0"><code>68.0</code> (<code>67–72</code>)</td>
+<td class="is-num" data-value="67"><code>67</code> (<code>+0</code>)</td>
+<td class="is-num cell-stop" data-value="437.62"><code>$437.62</code> (<code>-2.1%</code>)</td>
+<td class="is-num cell-target" data-value="460.46"><code>$460.46</code> (<code>+3.0%</code>)</td>
+<td class="is-num" data-value="1.5"><code>1.5×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="6">6</td>
+<td><strong>SNOW</strong></td>
+<td>IT</td>
+<td><strong><span class="pill pill-rock">★ ROCCIA</span></strong></td>
+<td class="is-num" data-value="5"><code>5/5</code> · <strong><code>8/10</code></strong></td>
+<td class="is-num" data-value="8"><strong>8g</strong></td>
+<td class="is-num" data-value="74.0"><strong><code>74.0</code></strong> (<code>74–74</code>)</td>
+<td class="is-num" data-value="74"><code>74</code> (<code>+0</code>)</td>
+<td class="is-num cell-stop" data-value="295.65"><code>$295.65</code> (<code>-2.6%</code>)</td>
+<td class="is-num cell-target" data-value="328.16"><code>$328.16</code> (<code>+8.1%</code>)</td>
+<td class="is-num" data-value="3.1"><strong><code>3.1×</code></strong></td>
+</tr>
+<tr>
+<td class="is-num" data-value="7">7</td>
+<td><strong>NUE</strong></td>
+<td>Materials</td>
+<td><span class="pill pill-conf">● CONFERMATO</span></td>
+<td class="is-num" data-value="5"><code>5/5</code> · <strong><code>8/10</code></strong></td>
+<td class="is-num" data-value="8"><strong>8g</strong></td>
+<td class="is-num" data-value="69.6"><code>69.6</code> (<code>68–76</code>)</td>
+<td class="is-num" data-value="68"><code>68</code> (<code>+0</code>)</td>
+<td class="is-num cell-stop" data-value="274.12"><code>$274.12</code> (<code>-3.4%</code>)</td>
+<td class="is-num cell-target" data-value="299.43"><code>$299.43</code> (<code>+5.5%</code>)</td>
+<td class="is-num" data-value="1.6"><code>1.6×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="8">8</td>
+<td><strong>HUM</strong></td>
+<td>Health Care</td>
+<td><span class="pill pill-conf">● CONFERMATO</span></td>
+<td class="is-num" data-value="5"><code>5/5</code> · <strong><code>8/10</code></strong></td>
+<td class="is-num" data-value="7"><strong>7g</strong></td>
+<td class="is-num" data-value="68.2"><code>68.2</code> (<code>68–69</code>)</td>
+<td class="is-num" data-value="68"><code>68</code> (<code>+0</code>)</td>
+<td class="is-num cell-stop" data-value="434.14"><code>$434.14</code> (<code>-2.5%</code>)</td>
+<td class="is-num cell-target" data-value="462.87"><code>$462.87</code> (<code>+3.9%</code>)</td>
+<td class="is-num" data-value="1.5"><code>1.5×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="9">9</td>
+<td><strong>LDOS</strong></td>
+<td>Industrials</td>
+<td><strong><span class="pill pill-rock">★ ROCCIA</span></strong></td>
+<td class="is-num" data-value="5"><code>5/5</code> · <strong><code>7/10</code></strong></td>
+<td class="is-num" data-value="7"><strong>7g</strong></td>
+<td class="is-num" data-value="72.0"><strong><code>72.0</code></strong> (<code>69–74</code>)</td>
+<td class="is-num" data-value="69"><code>69</code> (<code>+0</code>)</td>
+<td class="is-num cell-stop" data-value="136.53"><code>$136.53</code> (<code>-2.3%</code>)</td>
+<td class="is-num cell-target" data-value="143.56"><code>$143.56</code> (<code>+2.7%</code>)</td>
+<td class="is-num" data-value="1.2"><code>1.2×</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="10">10</td>
+<td><strong>BEP</strong></td>
+<td>Utilities</td>
+<td><strong><span class="pill pill-rock">★ ROCCIA</span></strong></td>
+<td class="is-num" data-value="4"><code>4/5</code> · <strong><code>8/10</code></strong></td>
+<td class="is-num" data-value="3"><code>3g</code></td>
+<td class="is-num" data-value="70.0"><code>70.0</code> (<code>38–88</code>)</td>
+<td class="is-num" data-value="88"><code>88</code> (<code>+18</code>)</td>
+<td class="is-num cell-stop" data-value="36.23"><code>$36.23</code> (<code>-2.3%</code>)</td>
+<td class="is-num cell-target" data-value="39.65"><code>$39.65</code> (<code>+7.0%</code>)</td>
+<td class="is-num" data-value="3.1"><strong><code>3.1×</code></strong></td>
+</tr>
+<tr>
+<td class="is-num" data-value="11">11</td>
+<td><strong>SHOP</strong></td>
+<td>Industrials†</td>
+<td><strong><span class="pill pill-rock">★ ROCCIA</span></strong></td>
+<td class="is-num" data-value="4"><code>4/5</code> · <strong><code>9/10</code></strong></td>
+<td class="is-num" data-value="1"><code>1g</code></td>
+<td class="is-num" data-value="74.0"><strong><code>74.0</code></strong> (<code>42–92</code>)</td>
+<td class="is-num" data-value="72"><code>72</code> (<code>+30</code>)</td>
+<td class="is-num cell-stop" data-value="171.08"><code>$171.08</code> (<code>-3.5%</code>)</td>
+<td class="is-num cell-target" data-value="194.42"><code>$194.42</code> (<code>+9.7%</code>)</td>
+<td class="is-num" data-value="2.8"><strong><code>2.8×</code></strong></td>
+</tr>
+<tr>
+<td class="is-num" data-value="12">12</td>
+<td><strong>RBC</strong></td>
+<td>Industrials</td>
+<td><strong><span class="pill pill-rock">★ ROCCIA</span></strong></td>
+<td class="is-num" data-value="4"><code>4/5</code> · <strong><code>7/10</code></strong></td>
+<td class="is-num" data-value="4"><code>4g</code></td>
+<td class="is-num" data-value="67.2"><code>67.2</code> (<code>64–68</code>)</td>
+<td class="is-num" data-value="68"><code>68</code> (<code>+0</code>)</td>
+<td class="is-num cell-stop" data-value="522.72"><code>$522.72</code> (<code>-2.1%</code>)</td>
+<td class="is-num cell-target" data-value="574.05"><code>$574.05</code> (<code>+7.5%</code>)</td>
+<td class="is-num" data-value="3.5"><strong><code>3.5×</code></strong></td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Sintesi Resilienza:</strong> tra i titoli presenti anche nella Top 12 di giornata, <strong><code>SNOW</code></strong> (<code>8/10</code>, streak 8g, score immobile a <code>74</code>), <strong><code>BEP</code></strong> (<code>8/10</code>) e <strong><code>SHOP</code></strong> (<code>9/10</code>) sono gli unici con profilo <strong><span class="pill pill-rock">★ ROCCIA</span></strong>, affiancati da <strong><code>MOD</code></strong> (<code>10/10</code>, <code>R:R 4.2×</code>), <strong><code>IBM</code></strong> (<code>9/10</code>), <strong><code>V</code></strong> (<code>9/10</code>) e <strong><code>RBC</code></strong> (<code>7/10</code>, <code>R:R 3.5×</code>) come titoli ad altissima stabilità strutturale del segnale.</li>
+</ul>
+<div class="callout callout-warning"><span class="callout-ico" aria-hidden="true">⚠</span><div><strong>Validità dei volumi di fine anno:</strong> Solo 4 titoli su 12 (<code>IONQ</code>, <code>BEP</code>, <code>CVNA</code>, <code>TPR</code>) registrano <code>RVOL &gt; 1.0×</code> nella seduta o sulla mediana 3G — e i volumi di <code>BEP</code> includono un effetto tecnico da unificazione azionaria <code>BEP</code>+<code>BEPC</code> del 24 dicembre. Tutti i titoli dal #5 al #12 scambiano con <code>RVOL 1D/3D</code> tra <code>0.28×</code> e <code>0.81×</code>: costruttivo per le compressioni su supporto (<code>SNOW</code>, <code>APH</code>), ma <strong>non ancora confermato</strong> per i breakout sopra VAH (<code>CSCO</code>, <code>PANW</code>, <code>ANET</code>, <code>SHOP</code>, <code>META</code>, <code>GE</code>).</div></div>
+<hr>
+<h2 id="3-schede-operative-catalizzatori-verificati-top-">3. Schede Operative &amp; Catalizzatori Verificati (Top 10)</h2>
+<article class="setup-card">
+<h3>1. <strong>IONQ</strong> — Score <code>100</code> (<code>[36, 30, 20, 14, 0]</code>) · Risveglio da Compressione 5 Livelli</h3>
+<ul>
+<li><strong>Struttura prezzo/volumi:</strong> Compressione eccezionale di 5 livelli in <code>3.4%</code> (<code>0.4 ATR</code>): POC 1Y <code>$32.96</code>, POC 6M <code>$32.25</code>, POC 3M <code>$31.93</code>, POC 1M <code>$31.87</code>, AVWAP Q <code>$31.50</code>. Dopo un drawdown a 5G (<code>-11.54%</code>), il rimbalzo <code>+8.39%</code> riporta il prezzo sopra EMA9 (<code>$31.65</code>), EMA21 (<code>$30.96</code>) ed EMA50 (<code>$31.52</code>) con RSI neutro (<code>52.8</code>); resta però sotto EMA200 (<code>$38.56</code>).</li>
+<li><strong>Catalizzatore &amp; validità volumi:</strong> L&#x27;impennata con <strong>RVOL 1D <code>2.75×</code></strong> (<code>$930.7M/g</code>) è innescata dall&#x27;annuncio di S&amp;P Dow Jones Indices (29 dicembre) dell&#x27;ingresso nell&#x27;<strong>S&amp;P MidCap 400</strong> effettivo pre-market <strong>4 gennaio 2027</strong>, che attiva flussi passivi obbligatori di ETF e fondi indice. Sul piano operativo, Q3 2026 record (<code>$173.8M</code>, <code>+336%</code> YoY dopo l&#x27;acquisizione della fonderia <strong>SkyWater Technology</strong> completata a metà 2026), guidance FY2026 alzata a <code>$505M–$515M</code>, backlog <code>&gt; $1.2B</code> e capacità produttiva 2027 (<em>Superion 256</em>) indicata come esaurita.</li>
+<li><strong>Rischi &amp; livelli operativi:</strong> Volatilità molto elevata (<code>ATR% 8.47%</code>), perdite operative profonde (utile netto contabile distorto da rivalutazioni non-cash di warrant), multipli tirati, rischio diluizione/resale e possibile <em>sell-the-news</em> post-ribilanciamento del 4 gennaio. Prossimi earnings Q4 stimati <strong>24 febbraio 2027</strong>. Supporto chiave: cluster <code>$31.50–$31.90</code> (invalidazione sotto VAL <code>$28.83</code>); resistenze: VAH <code>$34.45</code>, poi EMA200 <code>$38.56</code>.</li>
+</ul>
+</article>
+<article class="setup-card">
+<h3>2. <strong>BEP</strong> — Score <code>88</code> (<code>[30, 24, 20, 14, 0]</code>) · Breakout VAH con Inversione POC</h3>
+<ul>
+<li><strong>Struttura prezzo/volumi:</strong> Forte <span class="pill pill-conf">↺ REVERSAL_UP</span> (POC 3M <code>$28.69</code> → POC 1M <code>$34.73</code>, <code>+4.7 ATR</code>) e breakout sopra <strong>VAH <code>$36.55</code></strong> (<code>+6.92%</code> 1D, <code>RS 1M +17.2pp</code>, <code>RS 3M +36.0pp</code>), con piena gerarchia rialzista EMA (<code>9/21/50/200</code>: <code>$35.52 / $34.50 / $32.83 / $31.64</code>).</li>
+<li><strong>Catalizzatore &amp; validità volumi:</strong> <strong>Elemento cruciale emerso dalla verifica:</strong> il 22 dicembre 2026 Brookfield Renewable ha chiuso la <strong>semplificazione societaria</strong> fondendo la doppia struttura (<code>BEP</code> L.P. + <code>BEPC</code>) nell&#x27;unica entità corporate <strong>Brookfield Renewable Partners Inc.</strong>; le azioni unificate di Classe A (conversione 1:1) hanno iniziato a negoziare sotto il singolo ticker <strong><code>BEP</code> dal 24 dicembre 2026</strong>. L&#x27;eliminazione del modello fiscale K-1 apre il titolo a ETF e indici mainstream, ma spiega in larga parte l&#x27;anomalia <strong>RVOL 3D <code>3.64×</code></strong> (<code>1D 1.50×</code>), che mescola reale re-rating e consolidamento tecnico dei volumi ex-BEPC. Fondamentali solidi: Q3 2026 FFO <code>$346M</code> (<code>$0.51/unità</code>, <code>+15%</code> YoY), pipeline <code>~90 GW</code>, integrazione <strong>Aypa Power</strong> (battery storage) e <strong>Boralex</strong>, liquidità <code>&gt; $5.1B</code>, yield <code>~4.3%</code> con target crescita distribuzioni <code>+5–9%</code>.</li>
+<li><strong>Rischi &amp; livelli operativi:</strong> Perdita netta GAAP Q3 (<code>-$314M</code> da ammortamenti), rischio esecuzione su piano capex <code>$11B+</code> in 5 anni, volatilità post-fusione e breve termine tirato (<code>RSI 67.4</code>, <code>Spinta 9&gt;21</code>). Prossimi earnings Q4/FY26 confermati il <strong>29 gennaio 2027</strong> (consenso FFO FY <code>~$2.23</code>). Evitare inseguimenti sul picco: monitorare tenuta/retest in area VAH <code>$36.55</code> o EMA9 <code>$35.52</code> (supporto strutturale POC 1M <code>$34.73</code>).</li>
+</ul>
+</article>
+<article class="setup-card">
+<h3>3. <strong>CVNA</strong> — Score <code>76</code> (<code>[26, 24, 12, 14, 0]</code>) · Pullback Ordinato su POC 1M</h3>
+<ul>
+<li><strong>Struttura prezzo/volumi:</strong> Migrazione rialzista regolare (<code>1Y $65.73 → 3M $71.55 → 1M $79.27</code>, <code>+5.3 ATR</code>) in uptrend sano sopra tutte le EMA (<code>EMA200 $71.48</code>). Chiusura piatta (<code>-0.20%</code>) esattamente a contatto con <strong>POC 1M (<code>$79.27</code>)</strong> ed <strong>EMA9 (<code>$79.48</code>)</strong>, RSI bilanciato (<code>60.5</code>) e RS robusta (<code>+12.7pp</code> 1M / <code>+29.0pp</code> 3M).</li>
+<li><strong>Catalizzatore &amp; validità volumi:</strong> <strong>RVOL 1D <code>1.57×</code></strong> su candela di assorbimento (mentre RVOL 3D è <code>0.57×</code> per settimana natalizia), a segnalare interesse attivo nell&#x27;area di equilibrio mensile. Lato fondamentale: Q3 2026 con ricavi <code>&gt; $8B</code> e unità retail <code>+39%</code> YoY (<code>&gt; 217.000</code> veicoli).</li>
+<li><strong>Rischi &amp; livelli operativi:</strong> Tre campanelli d&#x27;allarme concreti emersi dalle verifiche: (1) dibattito sulla compressione del <strong>GPU</strong> (<em>Gross Profit Per Unit</em>) e peso rilevante dei ricavi da originazione/vendita prestiti auto; (2) ridotta granularità nella guidance forward pluritrimestrale; (3) <strong>vendite insider persistenti</strong> (CFO Mark Jenkins <code>~$4.66M</code> il 1° dicembre; COO Ben Huston e amministratori via piani 10b5-1, senza acquisti open-market). Earnings Q4 stimati tra il <strong>17 e il 25 febbraio 2027</strong>. Livello operativo: tenuta di <code>$77.06–$79.27</code> (EMA21 / POC 1M) per breakout sopra VAH <code>$81.66</code>; stop strutturale sotto VAL <code>$74.26</code>.</li>
+</ul>
+</article>
+<article class="setup-card">
+<h3>4. <strong>TPR</strong> — Score <code>75</code> (<code>[30, 24, 12, 9, 0]</code>) · Reclaim Valore &amp; Breakout VAH con Volumi Genuini</h3>
+<ul>
+<li><strong>Struttura prezzo/volumi:</strong> <span class="pill pill-conf">↺ REVERSAL_UP</span> (POC 3M <code>$116.44</code> → POC 1M <code>$121.78</code>) con <strong>incrocio rialzista EMA 9&gt;21</strong> (<code>$126.82 &gt; $125.47</code>), superamento netto sia della <strong>VAH (<code>$129.77</code>)</strong> sia della <strong>EMA200 (<code>$129.93</code>)</strong> e forte spinta settimanale (<code>+8.68%</code> 5D, <code>RSI 64.1</code>).</li>
+<li><strong>Catalizzatore &amp; validità volumi:</strong> È il <strong>breakout più pulito lato volumi</strong> della Top 12 in settimana festiva: <strong>RVOL 1D <code>1.11×</code> e RVOL 3D <code>1.64×</code></strong> (<code>$450.4M/g</code>) confermano accumulazione organica. Catalizzatori fondamentali: sovraperformance del brand <strong>Coach</strong> (<code>~+16%</code> YoY) che ha anticipato di due anni i target dell&#x27;Investor Day, guidance FY2027 a <code>$8.5B–$8.6B</code> di ricavi ed EPS adj. <code>$8.25–$8.35</code>, massiccio piano di ritorno agli azionisti da <strong><code>$2.0B</code></strong> (di cui <strong><code>$1.7B</code> in buyback</strong>) e revisioni stime al rialzo (upgrade Zacks <em>Strong Buy</em>).</li>
+<li><strong>Rischi &amp; livelli operativi:</strong> Concentrazione eccessiva su Coach con <strong>Kate Spade</strong> ancora debole, guidance che già incorpora una fascia dazi USA al ~20% (rischio compressione margini in caso di inasprimenti) e impiego aggressivo di cassa nei buyback su prezzi elevati. Prossimi earnings Q2 FY2027 (stagione holiday) attesi il <strong>4 febbraio 2027</strong> pre-market. Supporto chiave: retest <code>$129.80–$130.70</code> (VAH / EMA200 / POC 1Y); invalidazione sotto EMA21 <code>$125.47</code>.</li>
+</ul>
+</article>
+<article class="setup-card">
+<h3>5. <strong>SNOW</strong> — Score <code>74</code> (<code>[36, 24, 0, 14, 0]</code>) · Cluster 3 Livelli in Uptrend</h3>
+<ul>
+<li><strong>Struttura prezzo/volumi:</strong> Ampia migrazione 1Y→1M (<code>$174.88 → $295.70</code>, <code>+9.8 ATR</code>) seguita da consolidamento ordinato su <strong>cluster a 3 livelli</strong> (<code>POC 3M $295.88</code>, <code>POC 1M $295.70</code>, <code>AVWAP Q $299.23</code>), appena sopra VAH (<code>$303.40</code>) con <code>RSI 57.0</code> ed EMA tutte inclinate positivamente (<code>EMA200 $274.72</code>).</li>
+<li><strong>Catalizzatore &amp; validità volumi:</strong> Trimestrale Q3 FY27 (inizio dicembre) brillante: ricavi totali <code>$1.74B</code> (<code>+43%</code> YoY), product revenue <code>$1.68B</code> (<code>+45%</code> YoY, 4° trimestre consecutivo di accelerazione), NRR risalito al <code>129%</code>, margine operativo non-GAAP record (<code>16.6%</code>) e guidance FY27 alzata di <code>$162M</code> a <code>$6.232B</code>. Spinta strutturale dagli agenti AI proprietari (<strong>CoWork</strong> / <strong>CoCo</strong>) e dalla <strong>riclassificazione nel Russell Top 200 Index</strong> a dicembre 2026. <strong>Volumi sottili</strong> (<code>RVOL 1D 0.64×</code>, <code>3D 0.55×</code>): tipica fase di contrazione festiva in base, da validare con espansione a inizio gennaio.</li>
+<li><strong>Rischi &amp; livelli operativi:</strong> <strong>Transizione CFO</strong> annunciata contestualmente ai conti (sotto scrutinio per disciplina sui margini), costi di calcolo/inferenza AI potenzialmente diluitivi sul gross margin prodotto, volatilità tipica del modello <em>consumption-based</em> e multipli elevati. Area operativa: accumulo/difesa sul cluster <code>$295.50–$299.20</code>; trigger di accelerazione solo con chiusura sopra <code>$304–$306</code> accompagnata da <code>RVOL ≥ 1.3×</code>.</li>
+</ul>
+</article>
+<article class="setup-card">
+<h3>6. <strong>APH</strong> — Score <code>73</code> (<code>[36, 24, 0, 9, 4]</code>) · Compressione 4 Livelli Pre-Buyback <code>$4B</code></h3>
+<ul>
+<li><strong>Struttura prezzo/volumi:</strong> Pullback a bassa volatilità su <strong>cluster a 4 livelli</strong> (<code>POC 6M $79.17</code>, <code>AVWAP Q $78.39</code>, <code>POC 1M $77.34</code>, <code>POC 3M $77.33</code>), con EMA 9/21/50 compresse in meno di <code>$0.60</code> (<code>$77.30–$77.89</code>), appena sopra EMA200 (<code>$76.80</code>) e RSI scarico (<code>52.2</code>).</li>
+<li><strong>Catalizzatore &amp; validità volumi:</strong> Q3 2026 record (<code>$10.2B</code>, <code>+65%</code> YoY / <code>+37%</code> organico, IT datacom <code>&gt; +100%</code> su AI data center), EPS <code>$0.80</code> (<code>+11%</code> vs consenso), ordini <code>$12.2B</code> (<strong>book-to-bill <code>1.19:1</code></strong>), margine operativo <code>~29%</code>, FCF <code>$1.6B</code>. Guidance Q4 a <code>$10.3B–$10.5B</code>. <strong>Catalizzatore imminente:</strong> dal <strong>1° gennaio 2027</strong> entra in vigore il nuovo piano di <strong>buyback da <code>$4B</code></strong> su 3 anni (affiancato al dividendo alzato del <code>20%</code> a <code>$0.15</code> post-split 2:1). M&amp;A molto attivo: chiusa <strong>Empire Electronics</strong>, firmati accordi per <strong>AdvancedPCB</strong>, <strong>Dexgreen</strong> e <strong>Humanetics Sensors</strong> (linea di credito estesa a <code>$5.0B</code>). <strong>Volumi molto bassi</strong> (<code>RVOL 1D 0.45×</code>, <code>3D 0.48×</code>), coerenti con compressione pre-evento.</li>
+<li><strong>Rischi &amp; livelli operativi:</strong> Rischio integrazione delle acquisizioni multiple sui margini record, sensibilità a un eventuale rallentamento del capex AI hyperscaler, vendite insider dopo il rally e valutazione piena (<code>~21–22×</code> forward P/E). Earnings Q4 confermati il <strong>27 gennaio 2027</strong> pre-market. Livelli: trigger rialzista al superamento con volumi di <code>$79.20–$80.21</code> (POC 6M / VAH); supporto critico EMA200 <code>$76.80</code>.</li>
+</ul>
+</article>
+<article class="setup-card">
+<h3>7. <strong>CSCO</strong> — Score <code>72</code> (<code>[30, 24, 0, 14, 4]</code>) · Leader RS Core IT, Esteso nel Breve</h3>
+<ul>
+<li><strong>Struttura prezzo/volumi:</strong> Leader assoluto di forza relativa 1M della Top 12 (<strong><code>+38.0pp</code></strong> vs SPY, <code>+29.8pp</code> 3M) con migrazione POC enorme (<code>1Y $78.27 → 1M $131.86</code>, <code>+12.2 ATR</code>) e breakout VAH (<code>$133.91</code>). Tuttavia mostra <strong>ipercomprato evidente (<code>RSI 76.2</code>)</strong> su <strong>volumi festivi modesti (<code>RVOL 1D 0.59×</code>, <code>3D 0.74×</code>)</strong>.</li>
+<li><strong>Catalizzatore &amp; validità volumi:</strong> Q1 fiscale esplosivo (<code>$18.5B</code>, <code>+24%</code> YoY, ritmo massimo da oltre 10 anni; EPS adj. <code>+40%</code> a <code>$1.40</code>; networking <code>&gt; $11.1B</code>), con management che indica vendite di infrastruttura AI verso hyperscaler verso <strong><code>$9B</code> nell&#x27;esercizio</strong> (più che raddoppiate, ~12% dei ricavi) e progressiva integrazione software/sicurezza di Splunk. Breakout di fine anno privo però di spinta volumetrica istituzionale.</li>
+<li><strong>Rischi &amp; livelli operativi:</strong> Compressione del margine lordo prodotto (mix hardware + rincaro memorie), impegni d&#x27;acquisto saliti verso <code>$22B</code> (rischio cancellazioni/rinvii ordini hyperscaler), multiplo oltre <code>24×</code> forward P/E e forte estensione tecnica. Earnings Q2 FY27 attesi attorno al <strong>10–17 febbraio 2027</strong>. Operatività: non inseguire sopra <code>$135</code>; attendere eventuale rientro verso POC 1M <code>$131.86</code> o EMA9 <code>$129.45</code> (supporto EMA21 <code>$121.50</code>).</li>
+</ul>
+</article>
+<article class="setup-card">
+<h3>8. <strong>PANW</strong> — Score <code>72</code> (<code>[30, 24, 0, 14, 4]</code>) · Breakout Cybersecurity Post-Quantum, Ipercomprato</h3>
+<ul>
+<li><strong>Struttura prezzo/volumi:</strong> Migrazione Multi-POC più ampia dell&#x27;intera lista (<code>1Y $162.95 → 1M $457.96</code>, <code>+14.8 ATR</code>), <code>RS 1M +37.3pp</code> / <code>3M +34.4pp</code> e chiusura sopra VAH (<code>$499.14</code>). Come <code>CSCO</code>, è tecnicamente tirata (<code>RSI 73.3</code>) su volumi sotto media (<code>RVOL 1D 0.81×</code>, <code>3D 0.47×</code>).</li>
+<li><strong>Catalizzatore &amp; validità volumi:</strong> Q1 FY27 (fine novembre) sopra attese: ricavi <code>$3.44B</code> (<code>+39%</code> YoY), NGS ARR <code>$9.73B</code> (<code>+66%</code> YoY), EPS <code>$1.05</code>; guidance FY27 alzata a <code>$14.52B–$14.57B</code> ed EPS <code>$4.26–$4.30</code> (target margine FCF <code>≥ 40%</code> entro FY28). <strong>Forte catalizzatore settoriale di inizio dicembre:</strong> direttiva congiunta <strong>NSA + Big Tech</strong> per accelerare la migrazione alla <strong>crittografia post-quantum</strong>. M&amp;A: annunciata acquisizione all-stock da <strong><code>$4.5B</code> di Applied Compute</strong> + tuck-in <strong>Terra Security</strong>.</li>
+<li><strong>Rischi &amp; livelli operativi:</strong> Valutazione <em>priced for perfection</em> (<code>&gt; 110×</code> forward P/E), diluizione azionaria e pressione temporanea sui margini operativi (fino a ~100 bps nel FY27) legata ad Applied Compute, vendite 10b5-1 di fine dicembre del management (CFO). Earnings Q2 FY27 attesi attorno al <strong>16 febbraio 2027</strong>. Preferibile attendere consolidamento/retest tra VAH <code>$499.14</code> ed EMA9 <code>$488.07</code>.</li>
+</ul>
+</article>
+<article class="setup-card">
+<h3>9. <strong>ANET</strong> — Score <code>72</code> (<code>[30, 24, 0, 14, 4]</code>) · Networking AI Open Ethernet in Breakout</h3>
+<ul>
+<li><strong>Struttura prezzo/volumi:</strong> Uptrend pulito (<code>1Y $141.35 → 1M $194.39</code>, <code>+5.7 ATR</code>), <code>RS 1M +32.1pp</code>, chiusura sopra VAH (<code>$220.65</code>) con lieve pausa giornaliera (<code>-0.84%</code>) e <code>RSI 67.7</code>, ma su volumi natalizi bassi (<code>RVOL 1D 0.65×</code>, <code>3D 0.60×</code>).</li>
+<li><strong>Catalizzatore &amp; validità volumi:</strong> Guidance Q4 2026 a <code>$3.9B–$4.0B</code> (trimestrale attesa a febbraio 2027). Alla Barclays Global Tech Conference di dicembre il management ha indicato crescita ricavi <strong>FY2027 al <code>38–40%</code></strong> (<code>~$18.5B</code>, margine operativo <code>~49%</code>), con vendite AI networking viste raddoppiare da <code>~$3.5B</code> (2026) a <strong><code>~$7B</code> nel 2027</strong> su oltre 100 clienti Etherlink AI (<em>Open Ethernet</em>). La rimozione dal Russell Top 50 a inizio dicembre è risultata un mero ribilanciamento tecnico.</li>
+<li><strong>Rischi &amp; livelli operativi:</strong> Multiplo elevato (<code>&gt; 50×</code> P/E trailing), assorbimento di capitale circolante (scorte salite oltre <code>$3.2B</code> con flessione sequenziale del FCF Q3 e impegni pluriennali su memorie), concentrazione su grandi cloud provider e vendite 10b5-1 di executive (COO). Livelli: supporto immediato EMA9 <code>$224.98</code> e VAH <code>$220.65</code> (zona critica di tenuta per conferma volumi a gennaio).</li>
+</ul>
+</article>
+<article class="setup-card">
+<h3>10. <strong>SHOP</strong> — Score <code>72</code> (<code>[30, 24, 0, 14, 4]</code>) · Record Holiday GMV &amp; AI Agentic Checkout</h3>
+<ul>
+<li><strong>Struttura prezzo/volumi:</strong> Uptrend consolidato (<code>1Y $117.76 → 1M $166.64</code>, <code>+5.7 ATR</code>), <code>RS 1M +23.9pp</code> / <code>3M +23.2pp</code>, breakout VAH (<code>$173.22</code>) con <code>RSI 65.7</code> e segnale <code>Test EMA 9/21</code> (<code>EMA9 $172.73</code>). <strong>Attenzione ai volumi:</strong> registra l&#x27;<code>RVOL 1D</code> più basso della Top 12 (<strong><code>0.28×</code></strong>, 3D <code>0.64×</code>).</li>
+<li><strong>Catalizzatore &amp; validità volumi:</strong> Il rally di dicembre è stato alimentato dal <strong>Black Friday–Cyber Monday record</strong> (<strong><code>$18.1B</code> GMV</strong> in 4 giorni, <code>+24%</code> YoY, picco <code>$6.8M/min</code>, <code>&gt; 94M</code> acquirenti), a seguito di un Q3 robusto (<code>$3.74B</code> ricavi <code>+31.6%</code> YoY; Merchant Solutions <code>+35.5%</code>; penetrazione Shopify Payments <code>&gt; 68%</code>; FCF margin <code>22%</code>). Guidance Q4: ricavi <em>&quot;low-thirties %&quot;</em> e FCF margin <code>~19%</code>. Tema emergente: adozione di Shop Pay come checkout nativo per l&#x27;<strong>AI agentic commerce</strong> (es. espansione agenti AI Meta in UE).</li>
+<li><strong>Rischi &amp; livelli operativi:</strong> Liquidità della seduta estremamente sottile (<code>0.28×</code>), valutazione ricca dopo il recupero dai minimi (<code>~$94</code>) e aumento spese operative AI/marketing che frena l&#x27;espansione sequenziale dei margini. Earnings Q4 attesi tra il <strong>10 e il 17 febbraio 2027</strong>. Attendere conferma volumetrica sopra <code>$177–$180</code> o difesa dell&#x27;area <code>$172.70–$173.20</code> (EMA9 / VAH).</li>
+</ul>
+</article>
+<hr>
+<h2 id="4-sintesi-rapida-11-12-watchlist-operativa">4. Sintesi Rapida #11–#12 &amp; Watchlist Operativa</h2>
+<ul>
+<li><strong>#11 META (<code>sc=72</code>, <code>$722.07</code>, <code>RVOL 0.61×</code>, <code>RSI 63.0</code>):</strong> Breakout VAH (<code>$700.77</code>) e tenuta EMA9 (<code>$714.82</code>) sostenuti da Core Ads Q3 (<code>$64.6B</code>, <code>+26%</code> YoY, prezzi medi adv <code>+14%</code>), Advantage+ e rollout dei modelli AI <em>Muse</em>. <strong>Rischio chiave:</strong> Capex FY2026 confermato a <code>$135B–$145B</code> (FCF Q3 negativo <code>-$2.12B</code>), spese 2027 stimate fino a <code>~$229B</code> e contenziosi regolatori USA/UE.</li>
+<li><strong>#12 GE (<code>sc=72</code>, <code>$354.47</code>, <code>RVOL 0.60×</code>, <code>RSI 59.5</code>):</strong> <span class="pill pill-conf">↺ REVERSAL_UP</span> + breakout VAH (<code>$348.26</code>) con backlog servizi commerciali <code>&gt; $170B</code>, ordini Q3 <code>+49%</code> (<code>$19B</code>), guidance FY26 alzata (EPS <code>$8.00–$8.10</code>, FCF <code>$9.1B–$9.4B</code>) e ritorno del <code>100%</code> del FCF (<code>$4B</code> buyback Q3). <strong>Rischio emerso a fine dicembre:</strong> fallimento del test di validazione della modifica <em>mid-seal</em> sul motore <strong>GE9X</strong> (777X) + <code>$300M</code> di costi aggiuntivi stimati nel 2027, che ha innescato il downgrade di DZ Bank a <em>Sell</em> (<code>$295</code>). Earnings Q4 il <strong>21 gennaio 2027</strong>.</li>
+</ul>
+<h3>Calendario Catalizzatori Imminenti &amp; Priorità di Esecuzione</h3>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Tabella dati 7"><table id="tbl-7" class="data-table is-sortable"><thead><tr>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-7" command="--sort" aria-description="Ordinabile"><span>Data</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="text"><button type="button" class="sort-btn" commandfor="tbl-7" command="--sort" aria-description="Ordinabile"><span>Titolo</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-7" command="--sort" aria-description="Ordinabile"><span>Evento / Catalizzatore</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+<th scope="col" data-type="number" class="is-num"><button type="button" class="sort-btn" commandfor="tbl-7" command="--sort" aria-description="Ordinabile"><span>Focus Operativo</span><span class="sort-ico" aria-hidden="true">↕</span></button></th>
+</tr></thead><tbody>
+<tr>
+<td class="is-num" data-value="2027"><strong>2027-01-01</strong></td>
+<td><strong>APH</strong></td>
+<td class="is-num" data-value="4">Avvio buyback triennale da <strong><code>$4B</code></strong></td>
+<td class="is-num" data-value="79.20">Monitorare breakout cluster <code>$79.20–$80.21</code> con ritorno volumi</td>
+</tr>
+<tr>
+<td class="is-num" data-value="2027"><strong>2027-01-04</strong></td>
+<td><strong>IONQ</strong></td>
+<td class="is-num" data-value="400">Ingresso effettivo <strong>S&amp;P MidCap 400</strong> (pre-market)</td>
+<td class="is-num" data-value="8.47">Gestire volatilità (<code>ATR% 8.47%</code>) e rischio <em>sell-the-news</em> su <code>$34.45</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="2027"><strong>2027-01-21</strong></td>
+<td><strong>GE</strong></td>
+<td class="is-num" data-value="4">Earnings Q4 / FY2026 + outlook 2027</td>
+<td class="is-num" data-value="9">Verificare aggiornamento costi/timeline GE9X su supporto <code>$348.26</code></td>
+</tr>
+<tr>
+<td class="is-num" data-value="2027"><strong>2027-01-27</strong></td>
+<td><strong>APH</strong></td>
+<td class="is-num" data-value="4">Earnings Q4 2026 (pre-market)</td>
+<td class="is-num">Conferma book-to-bill AI datacom e margini post-acquisizioni</td>
+</tr>
+<tr>
+<td class="is-num" data-value="2027"><strong>2027-01-29</strong></td>
+<td><strong>BEP</strong></td>
+<td class="is-num" data-value="4">Earnings Q4 / FY2026</td>
+<td class="is-num">Normalizzazione volumi post-fusione <code>BEP</code>/<code>BEPC</code> e FFO FY</td>
+</tr>
+<tr>
+<td class="is-num" data-value="2027"><strong>2027-02-04</strong></td>
+<td><strong>TPR</strong></td>
+<td class="is-num" data-value="2">Earnings Q2 FY2027 (holiday, pre-market)</td>
+<td class="is-num" data-value="130">Verifica momentum Coach, impatto dazi e tenuta area <code>$130</code></td>
+</tr>
+</tbody></table></div>
+<h4>Priorità Operative a Brevissimo</h4>
+<ul>
+<li><strong>Setup più pronti con volumi/compressione puliti:</strong> <code>TPR</code> (unico breakout con <code>RVOL 1D/3D &gt; 1.1×</code>), <code>APH</code> e <code>SNOW</code> (cluster multi-livello stretti da attivare al ritorno dei volumi di gennaio).</li>
+<li><strong>Setup event-driven da gestire tatticamente:</strong> <code>IONQ</code> (flusso indice 4 gennaio, volatilità elevata) e <code>BEP</code> (ottima struttura ma attendere normalizzazione volumi post-unificazione su retest <code>$35.50–$36.55</code>).</li>
+<li><strong>Leader da attendere su pullback/conferma volumi:</strong> <code>CSCO</code> (<code>RSI 76.2</code>), <code>PANW</code> (<code>RSI 73.3</code>), <code>ANET</code> (<code>RSI 67.7</code>) e <code>SHOP</code> (<code>RVOL 0.28×</code>).</li>
+</ul>
+    </div>
+  </main>
+
+  <div id="sortStatus" class="sr-only" role="status" aria-live="polite"></div>
+
+  <script>
+    // 1. Accessible sortable tables (Modern Web Guidance: invoker commands + click fallback, DOM row move)
+    (() => {
+      const collator = new Intl.Collator('it', { numeric: true, sensitivity: 'base' });
+      const status = document.getElementById('sortStatus');
+
+      function sortTableBy(table, button) {
+        const th = button.closest('th');
+        const tbody = table.tBodies[0];
+        if (!th || !tbody) return;
+        const dir = th.getAttribute('aria-sort') === 'ascending' ? 'descending' : 'ascending';
+        for (const h of table.tHead.rows[0].cells) h.removeAttribute('aria-sort');
+        th.setAttribute('aria-sort', dir);
+
+        const idx = th.cellIndex;
+        const type = th.dataset.type || 'text';
+        const factor = dir === 'ascending' ? 1 : -1;
+        const rows = [...tbody.rows];
+        const keyed = rows.map((row) => {
+          const cell = row.cells[idx];
+          const raw = cell?.dataset?.value ?? cell?.textContent?.trim() ?? '';
+          return { row, val: type === 'number' ? parseFloat(raw) : raw };
+        });
+        keyed.sort((a, b) => {
+          if (type === 'number') {
+            const na = Number.isFinite(a.val) ? a.val : -Infinity;
+            const nb = Number.isFinite(b.val) ? b.val : -Infinity;
+            return factor * (na - nb);
+          }
+          return factor * collator.compare(String(a.val), String(b.val));
+        });
+        for (const { row } of keyed) {
+          if (typeof tbody.moveBefore === 'function') tbody.moveBefore(row, null);
+          else tbody.appendChild(row);
+        }
+        if (status) status.textContent = `Ordinato per ${button.textContent.trim()}, ${dir === 'ascending' ? 'crescente' : 'decrescente'}`;
+      }
+
+      const supportsCmd = 'commandForElement' in HTMLButtonElement.prototype;
+      document.querySelectorAll('table.is-sortable').forEach((table) => {
+        table.addEventListener('command', (ev) => {
+          if (ev.command === '--sort' && ev.source) sortTableBy(table, ev.source);
+        });
+        if (!supportsCmd) {
+          table.tHead.querySelectorAll('button[command="--sort"]').forEach((btn) => {
+            btn.addEventListener('click', () => sortTableBy(table, btn));
+          });
+        }
+      });
+    })();
+
+    // 2. Theme toggle (Auto / Chiaro / Scuro)
+    (() => {
+      const btn = document.getElementById('themeToggle');
+      const modes = ['auto', 'light', 'dark'];
+      const labels = { auto: 'Tema: Auto', light: 'Tema: Chiaro', dark: 'Tema: Scuro' };
+      let cur = localStorage.getItem('screener-brief-theme') || 'auto';
+      function apply(m) {
+        cur = modes.includes(m) ? m : 'auto';
+        if (cur === 'auto') document.documentElement.removeAttribute('data-theme');
+        else document.documentElement.setAttribute('data-theme', cur);
+        btn.textContent = labels[cur];
+        localStorage.setItem('screener-brief-theme', cur);
+      }
+      btn.addEventListener('click', () => apply(modes[(modes.indexOf(cur) + 1) % modes.length]));
+      apply(cur);
+    })();
+  </script>
+</body>
+</html>

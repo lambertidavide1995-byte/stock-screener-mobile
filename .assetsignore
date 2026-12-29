@@ -1,0 +1,22 @@
+# Exclude backend engine, configs, and agent files from Cloudflare Workers public static assets.
+# Cloudflare Workers will ONLY serve index.html, report.html, manifest.webmanifest, sw.js, assets/, and data/.
+.git
+.git/
+.gitignore
+.assetsignore
+.agents
+.agents/
+.DS_Store
+AGENTS.md
+README.md
+requirements.txt
+engine
+engine/
+engine_data
+engine_data/
+config
+config/
+persistence
+persistence/
+reports
+reports/

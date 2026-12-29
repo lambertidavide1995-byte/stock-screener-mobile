@@ -1,0 +1,292 @@
+{
+  "asset_class_universe": [
+    {
+      "id": "US_EQUITIES",
+      "name_it": "Azioni USA Quotate (Public Equities)",
+      "ticker": "SPY",
+      "us_stock_t": 77.9,
+      "global_stock_t": 128.0,
+      "valuation_regime": "Mark-to-Market Giornaliero",
+      "liquidity_score": 10,
+      "pricing_freq_label": "Millisecondi (NYSE / NASDAQ)",
+      "category": "liquido",
+      "color": "#0ea5e9",
+      "role_it": "Motore della ricchezza USA (3,7× PIL totale incl. private); reagisce per primo a liquidità netta, tassi reali e utili.",
+      "phase1_bridge": "Z.1 F51.1 Azioni Operative ($77,9T escl. ETF) · 48,6% degli attivi finanziari famiglie."
+    },
+    {
+      "id": "US_TREASURIES",
+      "name_it": "Titoli di Stato USA (Treasuries)",
+      "ticker": "TLT",
+      "us_stock_t": 30.9,
+      "global_stock_t": 96.0,
+      "valuation_regime": "Mark-to-Market Giornaliero",
+      "liquidity_score": 10,
+      "pricing_freq_label": "Continuo (Collaterale Globale)",
+      "category": "liquido",
+      "color": "#6366f1",
+      "role_it": "Bene rifugio e tasso privo di rischio globale; sensibile a duration, inflazione e mix QRA (T-Bills vs Coupons).",
+      "phase1_bridge": "Z.1 F3.2 Marketable Treasuries ($30,88T) — Fase 3 M2."
+    },
+    {
+      "id": "CORP_CREDIT_MBS",
+      "name_it": "Obbligazioni Corporate (IG/HY) & Agency MBS",
+      "ticker": "HYG",
+      "us_stock_t": 31.8,
+      "global_stock_t": 54.0,
+      "valuation_regime": "Mark-to-Market (Liquidità Media)",
+      "liquidity_score": 7.5,
+      "pricing_freq_label": "Giornaliero (ETF / TRACE OTC)",
+      "category": "liquido",
+      "color": "#8b5cf6",
+      "role_it": "Ponte tra mercati pubblici e bilanci aziendali/immobiliari; lo spread HY anticipa stress su asset illiquidi.",
+      "phase1_bridge": "Z.1 F3.3 MBS + F3.5 Corporate & Foreign Bonds."
+    },
+    {
+      "id": "MONEY_MARKET_CASH",
+      "name_it": "Money Market Funds (MMF) & Depositi Liquidi",
+      "ticker": "SHY",
+      "us_stock_t": 26.5,
+      "global_stock_t": 95.0,
+      "valuation_regime": "Nominale / Par (NAV $1,00)",
+      "liquidity_score": 10,
+      "pricing_freq_label": "Istantaneo (T+0 / T+1)",
+      "category": "liquido",
+      "color": "#10b981",
+      "role_it": "Serbatoio di 'polvere asciutta' ($8,39T solo nei MMF Z.1); compete con l'equity finché i tassi a breve restano ~4%.",
+      "phase1_bridge": "Z.1 F2.2 Depositi + F52.1 Money Market Funds."
+    },
+    {
+      "id": "GOLD_PRECIOUS",
+      "name_it": "Oro Fisico & Metalli Preziosi",
+      "ticker": "GLD",
+      "us_stock_t": 3.2,
+      "global_stock_t": 24.0,
+      "valuation_regime": "Mark-to-Market Giornaliero",
+      "liquidity_score": 9,
+      "pricing_freq_label": "24/5 (LBMA / COMEX / ETF)",
+      "category": "liquido",
+      "color": "#f59e0b",
+      "role_it": "Assicurazione monetaria contro deficit fiscali, de-dollarizzazione e rischi geopolitici; correlazione bassa con equity.",
+      "phase1_bridge": "Modulo Satellite S2 Fase 1 (Oro fisico & Riserve Banche Centrali)."
+    },
+    {
+      "id": "COMMODITIES_ENERGY",
+      "name_it": "Materie Prime (Petrolio, Rame, Energia)",
+      "ticker": "USO",
+      "us_stock_t": 1.8,
+      "global_stock_t": 7.5,
+      "valuation_regime": "Mark-to-Market Giornaliero",
+      "liquidity_score": 8,
+      "pricing_freq_label": "Continuo (Futures CME / LME)",
+      "category": "liquido",
+      "color": "#f97316",
+      "role_it": "Termometro dell'economia fisica (Rame = ciclo industriale/AI data center; Petrolio = shock inflattivo).",
+      "phase1_bridge": "Ponte Fase 3 M5 (GVC Energia & Minerali Critici)."
+    },
+    {
+      "id": "CRYPTO_DIGITAL",
+      "name_it": "Cripto-Asset (Bitcoin, Ethereum, Stablecoin)",
+      "ticker": "BTC-USD",
+      "us_stock_t": 1.4,
+      "global_stock_t": 2.4,
+      "valuation_regime": "Mark-to-Market 24/7",
+      "liquidity_score": 8.5,
+      "pricing_freq_label": "24/7/365 (Massima Reattività)",
+      "category": "liquido",
+      "color": "#ec4899",
+      "role_it": "Asset a più alto beta verso la Liquidità Netta globale; anticipa spesso i cambi di regime risk-on / risk-off.",
+      "phase1_bridge": "Modulo Satellite S1 Fase 1 (SNA 2025 Non-Produced Assets)."
+    },
+    {
+      "id": "REITS_LISTED",
+      "name_it": "Immobiliare Quotato (REITs)",
+      "ticker": "VNQ",
+      "us_stock_t": 1.5,
+      "global_stock_t": 2.6,
+      "valuation_regime": "Mark-to-Market Giornaliero",
+      "liquidity_score": 8,
+      "pricing_freq_label": "Giornaliero (Anticipa il Mattone)",
+      "category": "liquido",
+      "color": "#14b8a6",
+      "role_it": "Termometro in tempo reale del Real Estate commerciale (CRE): sconta con 6-12 mesi di anticipo le perizie private.",
+      "phase1_bridge": "Ponte tra mercati pubblici e Immobiliare CRE (Fase 1 Look-Through)."
+    },
+    {
+      "id": "REAL_ESTATE_PHYSICAL",
+      "name_it": "Immobiliare Fisico (Residenziale + CRE)",
+      "ticker": null,
+      "us_stock_t": 76.0,
+      "global_stock_t": 380.0,
+      "valuation_regime": "Perizie / Transazioni Rare (Valuation Smoothing)",
+      "liquidity_score": 2.5,
+      "pricing_freq_label": "Trimestrale / Annuale (Lag 6–18 mesi)",
+      "category": "illiquido",
+      "color": "#64748b",
+      "role_it": "Ancora patrimoniale della Classe Media USA ($49,8T residenziale + ~$26T CRE/imprese), resa più liquida da mutui 30Y fissi & HELOC.",
+      "phase1_bridge": "Fase 1 Asset Reali S.14 + S11.2 Look-Through."
+    },
+    {
+      "id": "PRIVATE_MARKETS",
+      "name_it": "Private Equity, Private Credit & Imprese Non Quotate",
+      "ticker": "BIZD",
+      "us_stock_t": 25.4,
+      "global_stock_t": 45.0,
+      "valuation_regime": "Mark-to-Model / NAV Differito (Valuation Smoothing)",
+      "liquidity_score": 2.0,
+      "pricing_freq_label": "Trimestrale / Exit Pluriennali (Scarti 30–40%)",
+      "category": "illiquido",
+      "color": "#334155",
+      "role_it": "Involucri societari per asset lenti: la volatilità reale resta nascosta finché non emerge negli spread HY o nello sconto NAV delle BDC quotate.",
+      "phase1_bridge": "Fase 1 S11.2 LLC/S-Corp ($17,2T) + Private Funds Form PF ($8,2T)."
+    }
+  ],
+  "global_wealth_architecture": [
+    {
+      "area": "Stati Uniti (Lead Globale)",
+      "dominant_asset": "Azioni & Fondi (~48,6% attivi fin.; equity totale ~3,7× PIL)",
+      "valuation_regime": "Mark-to-Market giornaliero su gran parte della ricchezza marginale",
+      "wealth_effect": "Elevato e rapido (sia in espansione sia nei drawdown)",
+      "equity_share_fin_pct": 48.6,
+      "deposits_share_fin_pct": 12.8,
+      "real_estate_share_total_pct": 28.5,
+      "color": "#0ea5e9"
+    },
+    {
+      "area": "Eurozona",
+      "dominant_asset": "Immobiliare residenziale, depositi bancari & polizze assicurative",
+      "valuation_regime": "Perizie periodiche, transazioni rare, valori catastali o nominali",
+      "wealth_effect": "Basso e ritardato; patrimonio finanziario reale stagnante dal 2019",
+      "equity_share_fin_pct": 23.5,
+      "deposits_share_fin_pct": 33.0,
+      "real_estate_share_total_pct": 54.0,
+      "color": "#6366f1"
+    },
+    {
+      "area": "Cina",
+      "dominant_asset": "Immobiliare residenziale & liquidità/depositi (>35% attivi fin.)",
+      "valuation_regime": "Prezzi amministrati o mercati immobiliari congelati nello stress",
+      "wealth_effect": "Asimmetrico / Difensivo: il calo casa comprime i consumi",
+      "equity_share_fin_pct": 14.0,
+      "deposits_share_fin_pct": 46.0,
+      "real_estate_share_total_pct": 62.0,
+      "color": "#ef4444"
+    },
+    {
+      "area": "Giappone",
+      "dominant_asset": "Valuta e depositi (>35% fin.), pensioni e azioni in crescita (NISA)",
+      "valuation_regime": "Nominale (liquidità) + rivalutazione azionaria recente",
+      "wealth_effect": "Moderato, storicamente frenato dalla propensione alla liquidità",
+      "equity_share_fin_pct": 19.5,
+      "deposits_share_fin_pct": 50.5,
+      "real_estate_share_total_pct": 38.0,
+      "color": "#f59e0b"
+    }
+  ],
+  "macro_regimes": [
+    {
+      "id": "GOLDILOCKS",
+      "name_it": "1. Goldilocks / Disinflazione Ordinata",
+      "conditions_it": "Crescita Reale > 1,5% · Inflazione in calo verso 2% · Tassi Reali stabili/in discesa · Liquidità Netta espansiva",
+      "winners": ["Azioni Growth / Tech (QQQ, SPY)", "Treasury Lunghi (TLT)", "Corporate IG/HY", "Crypto (BTC)"],
+      "laggards": ["Cash / T-Bills (rendimento scende)", "Energia / Petrolio"],
+      "color": "#10b981"
+    },
+    {
+      "id": "REFLATION",
+      "name_it": "2. Reflazione / Boom Nominale",
+      "conditions_it": "Crescita Reale forte · Inflazione vischiosa (>2,5–3%) · Stimolo Fiscale & CapEx (AI / Infrastrutture)",
+      "winners": ["Azioni Cicliche & Small Caps (IWM, RSP)", "Rame & Materie Prime", "Oro (GLD)", "Bitcoin / Asset Reali"],
+      "laggards": ["Treasury Lunghi (TLT soffre per rendimenti alti)", "Bond a lunga duration"],
+      "color": "#0ea5e9"
+    },
+    {
+      "id": "STAGFLATION",
+      "name_it": "3. Stagflazione / Shock Offerta & Tassi",
+      "conditions_it": "Crescita in rallentamento · Inflazione persistente/alta · Fed restrittiva · Correlazione Azioni–Bond POSITIVA!",
+      "winners": ["Cash / Money Market (SHY, MMF ~4-5%)", "Oro (GLD)", "Energia / Petrolio (USO)", "Difensivi (XLP, XLU)"],
+      "laggards": ["Portafoglio 60/40 (soffrono SIA Azioni SIA Bond!)", "REITs & Immobiliare a leva"],
+      "color": "#f59e0b"
+    },
+    {
+      "id": "RECESSION",
+      "name_it": "4. Recessione / Deflazione & De-leveraging",
+      "conditions_it": "Crescita negativa · Spread HY & BDC in impennata · Riserve bancarie sotto soglia · Corsa al collaterale",
+      "winners": ["Treasury USA (TLT, IEF — Flight to Quality)", "Dollaro USA (DXY)", "Oro (dopo primo shock liquidità)"],
+      "laggards": ["Azioni Cicliche & Small Caps (IWM)", "High Yield & Private Credit (BIZD)", "Materie Prime & Crypto"],
+      "color": "#ef4444"
+    }
+  ],
+  "gics_sectors": [
+    {"ticker": "XLK", "name_it": "Information Technology", "group": "Growth / AI", "naics_bridge": "NAICS 51 & 334 (Tech / Semiconduttori)", "color": "#0ea5e9"},
+    {"ticker": "XLC", "name_it": "Communication Services", "group": "Growth / AI", "naics_bridge": "NAICS 51 (Big Tech Media / Piattaforme)", "color": "#38bdf8"},
+    {"ticker": "XLF", "name_it": "Financials", "group": "Ciclico / Tassi", "naics_bridge": "NAICS 52 (Finanza & Assicurazioni)", "color": "#6366f1"},
+    {"ticker": "XLY", "name_it": "Consumer Discretionary", "group": "Ciclico / Consumi", "naics_bridge": "NAICS 44-45 & 72 (Retail & Ospitalità)", "color": "#8b5cf6"},
+    {"ticker": "XLI", "name_it": "Industrials", "group": "Ciclico / CapEx", "naics_bridge": "NAICS 31-33, 23 & 48 (Manifattura & Trasporti)", "color": "#10b981"},
+    {"ticker": "XLV", "name_it": "Health Care", "group": "Difensivo / Biotech", "naics_bridge": "NAICS 62 & 3254 (Sanità & Pharma)", "color": "#14b8a6"},
+    {"ticker": "XLP", "name_it": "Consumer Staples", "group": "Difensivo", "naics_bridge": "NAICS 311 & 445 (Alimentare & Largo Consumo)", "color": "#64748b"},
+    {"ticker": "XLE", "name_it": "Energy", "group": "Inflazione / Materie Prime", "naics_bridge": "NAICS 21 (Estrazione Oil & Gas)", "color": "#f97316"},
+    {"ticker": "XLU", "name_it": "Utilities", "group": "Difensivo / AI Power", "naics_bridge": "NAICS 22 (Energia Elettrica & Reti AI)", "color": "#f59e0b"},
+    {"ticker": "XLRE", "name_it": "Real Estate (REITs)", "group": "Rate-Sensitive", "naics_bridge": "NAICS 53 (Immobiliare & CRE)", "color": "#ec4899"},
+    {"ticker": "XLB", "name_it": "Materials", "group": "Ciclico / Commodities", "naics_bridge": "NAICS 21 & 325 (Chimica & Metalli)", "color": "#84cc16"}
+  ],
+  "quarterly_calendar": {
+    "weeks": [
+      {"week": 1, "month_idx": 1, "label": "Sett. 1", "buyback_power": 25, "friction_score": 25, "tag": "Nuovi flussi 401(k) / Inizio trim."},
+      {"week": 2, "month_idx": 1, "label": "Sett. 2", "buyback_power": 35, "friction_score": 30, "tag": "Avvio trimestrali Banche"},
+      {"week": 3, "month_idx": 1, "label": "Sett. 3", "buyback_power": 55, "friction_score": 65, "tag": "Uscita blackout · Tax Day (solo Apr!)"},
+      {"week": 4, "month_idx": 1, "label": "Sett. 4", "buyback_power": 75, "friction_score": 35, "tag": "Mega-Cap utili → riapertura desk buyback"},
+      {"week": 5, "month_idx": 2, "label": "Sett. 5", "buyback_power": 90, "friction_score": 55, "tag": "Treasury QRA (T-Bills vs Coupons & TGA)"},
+      {"week": 6, "month_idx": 2, "label": "Sett. 6", "buyback_power": 100, "friction_score": 25, "tag": "Picco Buyback Open-Market (>80% S&P)"},
+      {"week": 7, "month_idx": 2, "label": "Sett. 7", "buyback_power": 95, "friction_score": 30, "tag": "Deposito SEC 13F (check crowding)"},
+      {"week": 8, "month_idx": 2, "label": "Sett. 8", "buyback_power": 85, "friction_score": 25, "tag": "Finestra liquida favorevole"},
+      {"week": 9, "month_idx": 2, "label": "Sett. 9", "buyback_power": 70, "friction_score": 35, "tag": "Ultime settimane piene di buyback"},
+      {"week": 10, "month_idx": 3, "label": "Sett. 10", "buyback_power": 35, "friction_score": 65, "tag": "Inizio Buyback Blackout Window"},
+      {"week": 11, "month_idx": 3, "label": "Sett. 11", "buyback_power": 15, "friction_score": 92, "tag": "Scadenze Fiscali Corporate (15 Mar/Giu/Set/Dic) + Blackout"},
+      {"week": 12, "month_idx": 3, "label": "Sett. 12", "buyback_power": 10, "friction_score": 95, "tag": "Quadruple Witching (3° ven.) · Reset Gamma Opzioni"},
+      {"week": 13, "month_idx": 3, "label": "Sett. 13", "buyback_power": 10, "friction_score": 98, "tag": "G-SIB Repo Window Dressing + Ribilanciamento 60/40"}
+    ],
+    "months": [
+      {
+        "month_idx": 1,
+        "title_it": "Mese 1 (Gennaio · Aprile · Luglio · Ottobre)",
+        "subtitle_it": "Riapertura flussi societari & drenaggio fiscale d'aprile",
+        "color": "#0ea5e9",
+        "events": [
+          "Avvio stagione degli utili (settimana 2–3): le società escono progressivamente dal blackout e riattivano i desk di buyback open-market.",
+          "Flussi pensionistici 401(k) e contributi automatici da busta paga particolarmente forti a inizio trimestre (soprattutto gennaio).",
+          "Eccezione critica di liquidità: metà aprile (15 aprile Tax Day federale) — i versamenti fiscali gonfiano rapidamente il TGA drenando centinaia di miliardi di riserve bancarie."
+        ]
+      },
+      {
+        "month_idx": 2,
+        "title_it": "Mese 2 (Febbraio · Maggio · Agosto · Novembre)",
+        "subtitle_it": "Setup Fiscale (QRA), Picco dei Buyback & Moduli SEC 13F",
+        "color": "#10b981",
+        "events": [
+          "Prima settimana: il Tesoro USA pubblica il Quarterly Refunding Announcement (QRA), fissando traiettoria del TGA e mix T-Bills vs Coupons per i 90–180 giorni successivi.",
+          "Oltre l'80% delle aziende S&P 500 ha riportato gli utili: la finestra per i buyback azionari open-market è alla massima capienza (acquirente anelastico al picco).",
+          "Metà mese (giorno 45): escono i moduli SEC 13F degli istituzionali (>100M$ AUM) — non per copiare ingressi vecchi, ma per misurare il crowding sulle mega-cap."
+        ]
+      },
+      {
+        "month_idx": 3,
+        "title_it": "Mese 3 (Marzo · Giugno · Settembre · Dicembre)",
+        "subtitle_it": "Massima frizione meccanica: Blackout, Tasse Corporate, Quad Witching & 60/40",
+        "color": "#ef4444",
+        "events": [
+          "1) Buyback Blackout Window: le grandi corporate sospendono gli acquisti discrezionali pre-utili (restano solo piani automatici Rule 10b5-1).",
+          "2) Scadenze fiscali trimestrali imprese (15 marzo, 15 giugno, 15 settembre, 15 dicembre): drenano liquidità dal settore privato verso il TGA.",
+          "3) Quadruple Witching (terzo venerdì): scadenza trimestrale derivati che azzera gran parte del gamma positivo delle opzioni che comprime la volatilità.",
+          "4) Ultimi 5–10 giorni lavorativi: banche G-SIB contraggono repo (window dressing) mentre fondi pensione e bilanciati 60/40 eseguono il ribilanciamento meccanico Equity ↔ Bond."
+        ]
+      }
+    ]
+  },
+  "structural_context_2026": {
+    "qra_nov_2026_note_it": "Nel QRA di novembre 2026 il Tesoro USA ha confermato il finanziamento pesante tramite T-Bills a breve (attingendo ai MMF), stimato un picco del TGA a $1.025B a fine novembre/gennaio con calo a ~$850B a fine dicembre, e mantenuto buyback sui Treasury off-the-run fino a $70B per sostenere la liquidità del mercato obbligazionario.",
+    "buybacks_2026_note_it": "S&P 500 buyback >$1T/anno (autorizzazioni $665B nei primi 4 mesi 2026; Apple $86,4B FY26, Nvidia $61,2B in 9M 2026), ma nei dati Z.1 F51.1 il 2026 mostra la polarizzazione chiave: le mega-cap cash-rich riacquistano mentre le imprese in pesante ciclo CapEx AI hanno azzerato i riacquisti o raccolto nuovo capitale.",
+    "mmf_ici_dec2026_t": 8.08,
+    "mmf_retail_dec2026_t": 3.11
+  }
+}
