@@ -9,7 +9,6 @@
 .DS_Store
 AGENTS.md
 README.md
-requirements.txt
 engine
 engine/
 engine_data
