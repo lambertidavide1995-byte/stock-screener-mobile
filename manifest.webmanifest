@@ -1,0 +1,24 @@
+{
+  "name": "Stock Screener USA — Daily Brief",
+  "short_name": "Screener",
+  "description": "Report giornaliero USA & ADR >= $10B: Multi-POC 5Y, Persistenza Score, Target T1/T2 e Limiti di Rottura.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Screener" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: light)" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <title>Stock Screener USA — App</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#f4f6f9, #0b1120);
+      --surface: light-dark(#ffffff, #111827);
+      --surface-alt: light-dark(#f8fafc, #172033);
+      --ink: light-dark(#0f172a, #f1f5f9);
+      --muted: light-dark(#475569, #94a3b8);
+      --border: light-dark(#e2e8f0, #1f2937);
+      --border-strong: light-dark(#cbd5e1, #334155);
+      --topbar: #0f172a;
+      --topbar-ink: #f8fafc;
+      --accent: light-dark(#059669, #10b981);
+      --accent-soft: light-dark(#ecfdf5, rgba(16, 185, 129, 0.18));
+      --blue: light-dark(#0284c7, #38bdf8);
+      --blue-soft: light-dark(#e0f2fe, rgba(56, 189, 248, 0.18));
+      --red: light-dark(#b91c1c, #f87171);
+      --red-soft: light-dark(#fee2e2, rgba(248, 113, 113, 0.18));
+      --amber: light-dark(#b45309, #fbbf24);
+      --amber-soft: light-dark(#fef3c7, rgba(251, 191, 36, 0.18));
+      --focus: light-dark(#047857, #34d399);
+      scrollbar-color: light-dark(#94a3b8, #475569) transparent;
+    }
+    *, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { scrollbar-gutter: stable; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
+      font-size: 0.94rem;
+      line-height: 1.5;
+      text-align: start;
+      padding-bottom: calc(4.8rem + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+    :where(h2, h3, th) { text-wrap: balance; }
+    :where(p, li) { text-wrap: pretty; overflow-wrap: break-word; }
+
+    /* Top app bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--topbar);
+      color: var(--topbar-ink);
+      padding: calc(0.75rem + env(safe-area-inset-top)) 1rem 0.75rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .topbar-inner {
+      max-inline-size: 64rem;
+      margin-inline: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .brand-row { display: flex; align-items: center; gap: 0.6rem; min-inline-size: 0; }
+    .brand-dot {
+      inline-size: 0.55rem;
+      block-size: 0.55rem;
+      border-radius: 999px;
+      background: #10b981;
+      flex-shrink: 0;
+    }
+    .brand-title { font-size: 1rem; font-weight: 800; letter-spacing: -0.02em; }
+    .brand-sub { font-size: 0.74rem; color: #94a3b8; font-variant-numeric: tabular-nums; }
+
+    .btn-refresh {
+      appearance: none;
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      background: #059669;
+      color: #ffffff;
+      border-radius: 999px;
+      min-block-size: 2.4rem;
+      padding: 0.4rem 0.9rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .btn-refresh:hover { background: #047857; }
+    .btn-refresh:focus-visible, .tab-btn:focus-visible, .chip:focus-visible, .search-input:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+    .btn-refresh.loading svg { animation: spin 0.8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .container {
+      max-inline-size: 64rem;
+      margin-inline: auto;
+      padding: 0.85rem 0.75rem 1rem;
+    }
+    /* No padding/margin/bg on panel wrapper itself (per Modern Web Guidance tabs + hidden="until-found") */
+    .panel-inner { display: block; }
+
+    /* Filter / search bar for Top 12 and Persistenti */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.8rem;
+    }
+    .search-input {
+      flex: 1 1 11rem;
+      min-block-size: 2.5rem;
+      padding: 0.45rem 0.8rem;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font: inherit;
+      font-size: 0.86rem;
+    }
+    .chip-group { display: flex; gap: 0.35rem; overflow-x: auto; scrollbar-width: none; }
+    .chip-group::-webkit-scrollbar { display: none; }
+    .chip {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--muted);
+      border-radius: 999px;
+      min-block-size: 2.25rem;
+      padding: 0.3rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .chip[aria-pressed="true"] {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Adaptive responsive card grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.75rem;
+    }
+    @media (min-width: 780px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    article.card {
+      container-type: inline-size;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 0.95rem 1rem;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      font-variant-numeric: tabular-nums;
+    }
+    .card-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem 1.1rem;
+      margin-bottom: 0.8rem;
+    }
+    .stock-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; }
+    .ticker { font-size: 1.08rem; font-weight: 800; letter-spacing: -0.015em; }
+    .price-tag { font-weight: 600; font-size: 0.92rem; color: var(--muted); margin-inline-start: 0.25rem; }
+    .stock-sub { font-size: 0.76rem; color: var(--muted); margin-top: 0.1rem; }
+    .score-pill {
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid color-mix(in oklab, var(--accent) 28%, transparent);
+      white-space: nowrap;
+    }
+
+    .badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0 0.65rem; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.2rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.18rem 0.52rem;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .pill-rock, .pill-up { background: var(--accent-soft); color: var(--accent); border-color: color-mix(in oklab, var(--accent) 30%, transparent); }
+    .pill-conf { background: var(--blue-soft); color: var(--blue); border-color: color-mix(in oklab, var(--blue) 30%, transparent); }
+    .pill-warn { background: var(--amber-soft); color: var(--amber); border-color: color-mix(in oklab, var(--amber) 30%, transparent); }
+    .pill-peak, .pill-down { background: var(--red-soft); color: var(--red); border-color: color-mix(in oklab, var(--red) 30%, transparent); }
+
+    .lvl-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.48rem;
+    }
+    @container (min-width: 440px) {
+      .lvl-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .lvl-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.5rem 0.6rem;
+    }
+    .lvl-k { font-size: 0.67rem; text-transform: uppercase; font-weight: 700; color: var(--muted); letter-spacing: 0.02em; }
+    .lvl-v { font-size: 0.88rem; font-weight: 800; margin-top: 0.14rem; }
+    .lvl-d { font-size: 0.7rem; color: var(--muted); margin-top: 0.08rem; }
+    .pos { color: var(--accent); }
+    .neg { color: var(--red); }
+
+    .poc-strip {
+      margin-top: 0.6rem;
+      padding-top: 0.5rem;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 0.74rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem 0.7rem;
+    }
+    .poc-strip strong { color: var(--ink); }
+
+    /* Brief HTML section */
+    .brief-body h2 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin: 1.4rem 0 0.65rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 2px solid var(--border);
+    }
+    .brief-body h2:first-child { margin-top: 0; }
+    .brief-body h3 { font-size: 0.96rem; margin: 1.05rem 0 0.45rem; color: var(--accent); }
+    .brief-body h4 { font-size: 0.88rem; margin: 0.8rem 0 0.35rem; color: var(--muted); }
+    .brief-body p, .brief-body li { font-size: 0.87rem; }
+    .brief-body ul, .brief-body ol { padding-inline-start: 1.15rem; margin: 0.4rem 0 0.7rem; }
+    .brief-body code {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 0.05rem 0.32rem;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .brief-body .setup-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-inline-start: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 0.75rem 0.85rem;
+      margin: 0.65rem 0;
+    }
+    .brief-body .setup-card h3 { margin-top: 0; color: var(--ink); }
+    .brief-body .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 0.55rem 0 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+    }
+    .brief-body table { width: 100%; border-collapse: collapse; font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+    .brief-body th, .brief-body td { padding: 0.46rem 0.55rem; border-bottom: 1px solid var(--border); text-align: start; white-space: nowrap; }
+    .brief-body th { background: var(--surface-alt); color: var(--muted); font-size: 0.69rem; text-transform: uppercase; font-weight: 700; }
+    .brief-body .sort-btn { appearance: none; border: none; background: transparent; color: inherit; font: inherit; padding: 0; text-transform: inherit; display: inline-flex; gap: 0.25rem; }
+    .brief-body .sort-ico { display: none; }
+    .brief-body .callout {
+      display: flex;
+      gap: 0.55rem;
+      background: var(--blue-soft);
+      border-inline-start: 3.5px solid var(--blue);
+      padding: 0.65rem 0.8rem;
+      border-radius: 8px;
+      margin: 0.7rem 0;
+      font-size: 0.82rem;
+    }
+    .brief-body .callout-warning { background: var(--amber-soft); border-inline-start-color: var(--amber); }
+
+    /* Sparkline & sector bars */
+    .spark-row { display: flex; align-items: center; justify-content: space-between; gap: 0.65rem; margin-top: 0.55rem; }
+    .bar-row { display: flex; align-items: center; gap: 0.55rem; margin-bottom: 0.55rem; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+    .bar-lbl { inline-size: 3.2rem; font-weight: 800; }
+    .bar-track { flex: 1; block-size: 0.62rem; background: var(--surface-alt); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+    .bar-fill { block-size: 100%; border-radius: 999px; }
+    .bar-val { inline-size: 4.3rem; text-align: end; font-weight: 700; font-size: 0.78rem; }
+
+    /* Bottom accessible tab bar (non-color active bar indicator per WCAG 1.4.1 & Modern Web Guidance tabs) */
+    .tabbar {
+      position: fixed;
+      inset-inline: 0;
+      bottom: 0;
+      z-index: 50;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 0 0.35rem calc(0.4rem + env(safe-area-inset-bottom));
+    }
+    .tab-btn {
+      position: relative;
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 700;
+      min-block-size: 3.25rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.2rem;
+      padding: 0.35rem 0.2rem;
+      cursor: pointer;
+    }
+    .tab-btn[aria-selected="true"] { color: var(--accent); }
+    .tab-btn[aria-selected="true"]::before {
+      content: "";
+      position: absolute;
+      inset: 0 18% auto;
+      border-block-start: 3px solid var(--accent);
+      border-radius: 0 0 4px 4px;
+    }
+    .tab-btn svg { inline-size: 1.2rem; block-size: 1.2rem; }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(5.1rem + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(1rem);
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 60;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .empty { text-align: center; padding: 2.2rem 1rem; color: var(--muted); font-size: 0.88rem; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .btn-refresh.loading svg { animation: none; }
+      .toast { transition: none; }
+    }
+    @media (forced-colors: active) {
+      .pill, article.card, .tab-btn[aria-selected="true"]::before { border-color: CanvasText; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-row">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <div class="brand-title">Stock Screener USA</div>
+          <div class="brand-sub" id="metaSub">Caricamento dati…</div>
+        </div>
+      </div>
+      <button class="btn-refresh" id="refreshBtn" type="button" aria-label="Aggiorna ultimo report">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+        <span>Aggiorna</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="panel-brief" role="tabpanel" aria-labelledby="tab-brief" tabindex="0">
+      <div class="panel-inner">
+        <div class="card-section brief-body" id="briefContainer"><div class="empty">Caricamento ultimo report…</div></div>
+      </div>
+    </div>
+
+    <div id="panel-top" role="tabpanel" aria-labelledby="tab-top" hidden="until-found">
+      <div class="panel-inner">
+        <div class="toolbar">
+          <input class="search-input" id="topSearch" type="search" placeholder="Filtra ticker o settore (es. SNOW, IT)…" aria-label="Filtra Top 12 per ticker o settore" />
+          <div class="chip-group" role="group" aria-label="Filtro persistenza">
+            <button type="button" class="chip" data-filter="ALL" aria-pressed="true">Tutti</button>
+            <button type="button" class="chip" data-filter="ROCCIA" aria-pressed="false">★ Roccia</button>
+            <button type="button" class="chip" data-filter="CONFERMATO" aria-pressed="false">● Confermati</button>
+          </div>
+        </div>
+        <div class="cards-grid" id="topContainer"></div>
+      </div>
+    </div>
+
+    <div id="panel-pers" role="tabpanel" aria-labelledby="tab-pers" hidden="until-found">
+      <div class="panel-inner">
+        <div class="card-section" style="font-size:0.84rem;color:var(--muted)" id="persIntro"></div>
+        <div class="cards-grid" id="persContainer"></div>
+      </div>
+    </div>
+
+    <div id="panel-sec" role="tabpanel" aria-labelledby="tab-sec" hidden="until-found">
+      <div class="panel-inner">
+        <div class="card-section">
+          <h3 style="margin:0 0 0.75rem;font-size:0.96rem">Rotazione ETF GICS (RS 1M vs SPY)</h3>
+          <div id="secContainer"></div>
+        </div>
+        <div class="card-section">
+          <h3 style="margin:0 0 0.75rem;font-size:0.96rem">Distribuzione Regimi Multi-POC</h3>
+          <div id="migContainer"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <nav class="tabbar" role="tablist" aria-label="Sezioni Stock Screener">
+    <button type="button" class="tab-btn" id="tab-brief" data-tab="brief" role="tab" aria-selected="true" tabindex="0">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg>
+      <span>Brief</span>
+    </button>
+    <button type="button" class="tab-btn" id="tab-top" data-tab="top" role="tab" aria-selected="false" tabindex="-1">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+      <span>Top 12</span>
+    </button>
+    <button type="button" class="tab-btn" id="tab-pers" data-tab="pers" role="tab" aria-selected="false" tabindex="-1">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      <span>Persistenti</span>
+    </button>
+    <button type="button" class="tab-btn" id="tab-sec" data-tab="sec" role="tab" aria-selected="false" tabindex="-1">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="12" width="4" height="9"/><rect x="10" y="7" width="4" height="14"/><rect x="17" y="3" width="4" height="18"/></svg>
+      <span>Settori</span>
+    </button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    const fmtPct = (v) => (v == null ? '—' : `${v >= 0 ? '+' : ''}${Number(v).toFixed(1)}%`);
+    const fmtPx = (v) => (v == null ? '—' : `$${Number(v).toFixed(2)}`);
+
+    function badgeInfo(p) {
+      if (p === 'ROCCIA') return ['pill pill-rock', '★ ROCCIA'];
+      if (p === 'CONFERMATO') return ['pill pill-conf', '● CONFERMATO'];
+      if (p === 'IN RAFFORZAMENTO') return ['pill pill-warn', '▲ IN RAFF.'];
+      if (p === 'NUOVO PICCO') return ['pill pill-peak', '⚡ NUOVO PICCO'];
+      return ['pill', p || 'NEUTRO'];
+    }
+
+    function sparkSvg(arr) {
+      if (!arr || arr.length < 2) return '';
+      const W = 132, H = 32, pad = 3;
+      const mn = Math.min(...arr, 50), mx = Math.max(...arr, 85);
+      const span = Math.max(10, mx - mn);
+      const pts = arr.map((v, i) => {
+        const x = pad + (i / (arr.length - 1)) * (W - pad * 2);
+        const y = H - pad - ((v - mn) / span) * (H - pad * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(' ');
+      const lastX = W - pad;
+      const lastY = H - pad - ((arr[arr.length - 1] - mn) / span) * (H - pad * 2);
+      return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-label="Trend score ultime ${arr.length} sedute"><polyline fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" points="${pts}"/><circle cx="${lastX.toFixed(1)}" cy="${lastY.toFixed(1)}" r="3" fill="var(--accent)"/></svg>`;
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+    }
+
+    let CURRENT_DATA = null;
+    let ACTIVE_FILTER = 'ALL';
+
+    function renderTopCards() {
+      if (!CURRENT_DATA) return;
+      const meta = CURRENT_DATA.meta || {};
+      const q = (document.getElementById('topSearch').value || '').trim().toLowerCase();
+      const rows = (CURRENT_DATA.top_rows || []).filter((r) => {
+        if (ACTIVE_FILTER !== 'ALL' && r.pbadge !== ACTIVE_FILTER) return false;
+        if (!q) return true;
+        return (r.s || '').toLowerCase().includes(q) || (r.n || '').toLowerCase().includes(q) || (r.sec || '').toLowerCase().includes(q);
+      });
+      document.getElementById('topContainer').innerHTML = rows.map((r, idx) => {
+        const [bCls, bLbl] = badgeInfo(r.pbadge);
+        return `
+        <article class="card">
+          <div class="stock-head">
+            <div>
+              <div class="ticker">#${idx + 1} ${esc(r.s)}<span class="price-tag">${fmtPx(r.px)}</span></div>
+              <div class="stock-sub">${esc(r.n)} · ${esc(r.sec)} · $${r.mc}B · ${r.hy || 5}Y</div>
+            </div>
+            <div class="score-pill">Score ${r.sc}</div>
+          </div>
+          <div class="badges">
+            <span class="${bCls}">${bLbl} (${r.d10 || 0}/${meta.persistence_sessions || 10}g · stk ${r.stk || 0})</span>
+            <span class="pill">${esc(r.mig)}</span>
+            <span class="pill">RS1M ${r.rs1m >= 0 ? '+' : ''}${r.rs1m}pp</span>
+            <span class="pill">RVOL ${r.rv1}× / ${r.rv3}×</span>
+          </div>
+          <div class="lvl-grid">
+            <div class="lvl-box">
+              <div class="lvl-k">↓ Stop Tattico</div>
+              <div class="lvl-v neg">${fmtPx(r.st)} (${fmtPct(r.st_pct)})</div>
+              <div class="lvl-d">${esc(r.st_lbl)}</div>
+            </div>
+            <div class="lvl-box">
+              <div class="lvl-k">↓ Stop Strutturale</div>
+              <div class="lvl-v neg">${fmtPx(r.ss)} (${fmtPct(r.ss_pct)})</div>
+              <div class="lvl-d">${esc(r.ss_lbl)}</div>
+            </div>
+            <div class="lvl-box">
+              <div class="lvl-k">↑ Target 1 · R:R ${r.rr1}×</div>
+              <div class="lvl-v pos">${fmtPx(r.t1)} (${fmtPct(r.t1_pct)})</div>
+              <div class="lvl-d">${esc(r.t1_lbl)}</div>
+            </div>
+            <div class="lvl-box">
+              <div class="lvl-k">↑ Target 2 · R:R ${r.rr2}×</div>
+              <div class="lvl-v pos">${fmtPx(r.t2)} (${fmtPct(r.t2_pct)})</div>
+              <div class="lvl-d">${esc(r.t2_lbl)}</div>
+            </div>
+          </div>
+          <div class="poc-strip">
+            <span>POC 5Y <strong>${fmtPx(r.p5y)}</strong></span>
+            <span>3Y <strong>${fmtPx(r.p3y)}</strong></span>
+            <span>1Y <strong>${fmtPx(r.p1y)}</strong></span>
+            <span>3M <strong>${fmtPx(r.p3m)}</strong></span>
+            <span>1M <strong>${fmtPx(r.p1m)}</strong></span>
+            <span>Max 5Y <strong>${fmtPx(r.h5y)}</strong></span>
+          </div>
+        </article>`;
+      }).join('') || '<div class="empty">Nessun titolo corrisponde al filtro.</div>';
+    }
+
+    function renderAll(data) {
+      CURRENT_DATA = data;
+      const meta = data.meta || {};
+      document.getElementById('metaSub').textContent =
+        `Barre ${meta.latest_bar_date || '—'} · ${meta.history_window_years || 5}Y rolling · Sync ${meta.built_at || ''}`;
+
+      document.getElementById('briefContainer').innerHTML =
+        data.brief_html || '<div class="empty">Nessun report giornaliero disponibile ancora.</div>';
+
+      renderTopCards();
+
+      const pers = data.persistent_rows || [];
+      const nSess = meta.persistence_sessions || 10;
+      document.getElementById('persIntro').innerHTML =
+        `<strong>Persistenza &amp; Resilienza (ultime ${nSess} sedute):</strong> premia i titoli che confermano uno score alto e stabile nel tempo, separando i leader continui dai picchi isolati.`;
+      document.getElementById('persContainer').innerHTML = pers.map((r, idx) => {
+        const [bCls, bLbl] = badgeInfo(r.pbadge);
+        return `
+        <article class="card">
+          <div class="stock-head">
+            <div>
+              <div class="ticker">#${idx + 1} ${esc(r.s)}<span class="price-tag">${fmtPx(r.px)}</span></div>
+              <div class="stock-sub">${esc(r.n)} · ${esc(r.sec)}</div>
+            </div>
+            <span class="${bCls}">${bLbl}</span>
+          </div>
+          <div class="spark-row">
+            <div style="font-size:0.8rem">
+              <strong>${r.d10}/${nSess}g</strong> confermati · Streak <strong>${r.stk}g</strong><br>
+              Media 5g: <strong>${r.savg5}</strong> (<code>${r.smin5}–${r.smax5}</code>) · Oggi: <strong>${r.sc}</strong> (${r.sd1 >= 0 ? '+' : ''}${r.sd1})
+            </div>
+            <div>${sparkSvg(r.shist)}</div>
+          </div>
+          <div class="poc-strip">
+            <span>↓ Stop T <strong class="neg">${fmtPx(r.st)} (${fmtPct(r.st_pct)})</strong></span>
+            <span>↑ T1 <strong class="pos">${fmtPx(r.t1)} (${fmtPct(r.t1_pct)})</strong></span>
+            <span>R:R <strong>${r.rr1}×</strong></span>
+            <span>RS1M <strong>${r.rs1m >= 0 ? '+' : ''}${r.rs1m}pp</strong></span>
+          </div>
+        </article>`;
+      }).join('') || '<div class="empty">Storico persistenza in raccolta.</div>';
+
+      const secs = Object.entries(data.sector_etfs || {})
+        .filter(([k]) => k !== 'SPY')
+        .sort((a, b) => (b[1].rs1m || 0) - (a[1].rs1m || 0));
+      const maxAbs = Math.max(5, ...secs.map(([, v]) => Math.abs(v.rs1m || 0)));
+      document.getElementById('secContainer').innerHTML = secs.map(([k, v]) => {
+        const rs = Number(v.rs1m || 0);
+        const w = Math.min(100, (Math.abs(rs) / maxAbs) * 100);
+        const col = rs >= 0 ? 'var(--accent)' : 'var(--red)';
+        const arrow = rs >= 0 ? '↑' : '↓';
+        return `<div class="bar-row"><div class="bar-lbl">${esc(k)}</div><div class="bar-track"><div class="bar-fill" style="width:${w.toFixed(1)}%;background:${col}"></div></div><div class="bar-val" style="color:${col}">${arrow} ${rs >= 0 ? '+' : ''}${rs.toFixed(1)}pp</div></div>`;
+      }).join('');
+
+      const mig = data.by_migration || {};
+      const totM = Math.max(1, Object.values(mig).reduce((a, b) => a + b, 0));
+      const migMeta = [
+        ['UP_MIGRATION', '↑ Up', '#059669'],
+        ['REVERSAL_UP', '↺ Rev', '#0284c7'],
+        ['COMPRESSION', '≈ Base', '#d97706'],
+        ['MIXED', '↔ Mix', '#64748b'],
+        ['DOWN_MIGRATION', '↓ Down', '#dc2626'],
+      ];
+      document.getElementById('migContainer').innerHTML = migMeta.map(([k, lbl, col]) => {
+        const c = Number(mig[k] || 0);
+        const pct = (c * 100 / totM).toFixed(0);
+        return `<div class="bar-row"><div class="bar-lbl">${lbl}</div><div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${col}"></div></div><div class="bar-val">${c} (${pct}%)</div></div>`;
+      }).join('');
+    }
+
+    // Accessible Tabs with hidden="until-found", beforematch, and keyboard arrows
+    const tabs = [...document.querySelectorAll('[role="tab"]')];
+    const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+
+    function activateTab(tabBtn, shouldScroll = true) {
+      const targetId = `panel-${tabBtn.dataset.tab}`;
+      tabs.forEach((b) => {
+        const sel = b === tabBtn;
+        b.setAttribute('aria-selected', String(sel));
+        b.tabIndex = sel ? 0 : -1;
+      });
+      panels.forEach((p) => {
+        const active = p.id === targetId;
+        if (active) {
+          p.removeAttribute('hidden');
+          p.tabIndex = 0;
+        } else {
+          p.setAttribute('hidden', 'until-found');
+          p.removeAttribute('tabindex');
+        }
+      });
+      if (shouldScroll) window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    tabs.forEach((btn, idx) => {
+      btn.addEventListener('click', () => activateTab(btn));
+      btn.addEventListener('keydown', (e) => {
+        let next = null;
+        if (e.key === 'ArrowRight') next = tabs[(idx + 1) % tabs.length];
+        else if (e.key === 'ArrowLeft') next = tabs[(idx - 1 + tabs.length) % tabs.length];
+        else if (e.key === 'Home') next = tabs[0];
+        else if (e.key === 'End') next = tabs[tabs.length - 1];
+        if (next) {
+          e.preventDefault();
+          next.focus();
+          activateTab(next);
+        }
+      });
+    });
+
+    panels.forEach((panel) => {
+      panel.addEventListener('beforematch', () => {
+        const tabBtn = document.querySelector(`[data-tab="${panel.id.replace('panel-', '')}"]`);
+        if (tabBtn) activateTab(tabBtn, false);
+      });
+    });
+
+    document.getElementById('topSearch').addEventListener('input', renderTopCards);
+    document.querySelectorAll('.chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        ACTIVE_FILTER = chip.dataset.filter;
+        document.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+        renderTopCards();
+      });
+    });
+
+    async function loadData(manual = false) {
+      const btn = document.getElementById('refreshBtn');
+      btn.classList.add('loading');
+      try {
+        const resp = await fetch(`./data/mobile_bundle.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+        renderAll(data);
+        if (manual) showToast(`Aggiornato · Barre ${data.meta?.latest_bar_date || ''} (${data.meta?.dataHash || ''})`);
+      } catch (err) {
+        if (manual) showToast('Offline o dati non ancora sincronizzati');
+      } finally {
+        btn.classList.remove('loading');
+      }
+    }
+
+    document.getElementById('refreshBtn').addEventListener('click', () => loadData(true));
+    loadData(false);
+  </script>
+</body>
+</html>
